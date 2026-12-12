@@ -6,11 +6,17 @@ In-Text Citations
 
 Citations use standard Markdown link syntax targeting the bibliography file and the entry's citation key as an anchor (#key):
 * Explicit (Narrative): Use when the author's name is part of the sentence grammar.markdown
-As shown by [Callen, 2006](refs.bib.md#callen2006thermodynamics), entropy reaches a maximum at equilibrium.
-Use code with caution.
+
+```md
+As shown by [Callen, 2006](References.md#callen2006thermodynamics), entropy reaches a maximum at equilibrium.
+```
+
 * Implicit (Parenthetical): Use when the citation sits at the end of a clause or sentence.markdown
-The fundamental relation contains all thermodynamic information about a system ([Callen, 2006](refs.bib.md#callen2006thermodynamics)).
+
+```md
+The fundamental relation contains all thermodynamic information about a system ([Callen, 2006](References.md#callen2006thermodynamics)).
 Use code with caution.
+```
 
 Bibliography Format (.bib.md)
 
