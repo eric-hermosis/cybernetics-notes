@@ -1,5 +1,5 @@
 [project]
-name = "machine-learning-pages"
+name = "cybernetics-notes"
 version = "0.1.0"
 description = ""
 authors = [
@@ -11,7 +11,7 @@ dependencies = [
     "mkdocs (>=1.6.1,<2.0.0)",
     "mkdocs-material (>=9.7.1,<10.0.0)",
     "pymdown-extensions (>=10.19.1,<11.0.0)",
-    "mkdocs-bibtex (>=4.4.0,<5.0.0)"
+    "pybtex (>=0.25.1,<0.26)"
 ]
 
 

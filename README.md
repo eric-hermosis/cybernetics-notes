@@ -1,41 +1,13 @@
-## Citations & Bibliography
+# Cybernetics
 
-This repository uses a custom Markdown flavor that keeps citations human-readable in plain text, supports native click-to-jump navigation in standard Markdown editors, and compiles cleanly to LaTeX and BibTeX.
+Welcome! This is a living book where I work through my own ideas about what I call "Cybernetics". 
 
-In-Text Citations
+I call it *Cybernetics* first of all because I think it sounds cool, just like physics or mathematics. Second, because I respect the people who do academic research in machine learning, and I want to be clear about what I’m sharing here. Machine learning is an experimental field. 
 
-Citations use standard Markdown link syntax targeting the bibliography file and the entry's citation key as an anchor (#key):
-* Explicit (Narrative): Use when the author's name is part of the sentence grammar.markdown
+I can start from a few assumptions and derive a familiar equation on paper, but finding out whether those assumptions describe how a network actually learns takes experiments. That’s why I don’t present this as machine learning research but under the name of a sci-fi concept (not so sci-fi these days). I’m writing it as I go. As my understanding changes, I’ll revisit earlier chapters, correct mistakes, and sometimes change my mind. If you spot a gap in an argument or see a connection I’ve missed, just send me an email [eric.hermosis@gmail.com](mailto:eric.hermosis@gmail.com) or open a pull request in the repo [https://github.com/eric-hermosis/cybernetics-notes](https://github.com/eric-hermosis/cybernetics-notes).
 
-```md
-As shown by [Callen, 2006](References.md#callen2006thermodynamics), entropy reaches a maximum at equilibrium.
-```
+You can [start with the introduction](Cybernetics/Introduction.md) or go straight to [Inference](Cybernetics/Inference.md) or [Learning](Cybernetics/Learning.md). I have a few more half baked manuscripts like one about the geometric structure of the data or how can chemical potential be applied to enhace the training of smaller transformer models, I'll be adding those soon. On the other side, there are a lot of crazy ideas I want to explore like neural networks using complex numbers or learning with temperatures. Beginer friendly concepts will also be added to give the reader a smoth transition to more complex topics and make the book more complete.
 
-* Implicit (Parenthetical): Use when the citation sits at the end of a clause or sentence.markdown
+I'm doing this for self-learning, so I promise I won't be uploading AI slope, I will write or at least audit every equation you will find here. Right now the chapters have a very academical tone but that is because I copy-pasted a couple of preprints I uploaded to SSRN a time ago. 
 
-```md
-The fundamental relation contains all thermodynamic information about a system ([Callen, 2006](References.md#callen2006thermodynamics)).
-Use code with caution.
-```
-
-Bibliography Format (.bib.md)
-
-Store references in a .bib.md file using each citation key as a heading (#) above its fenced bibtex code block:
-markdown
-
-````md
-## callen2006thermodynamics
-```bibtex
-@book{callen2006thermodynamics,
-  title={Thermodynamics \& an introduction to thermostatistics},
-  author={Callen, Herbert B},
-  year={2006},
-  publisher={John wiley \& sons}
-}
-```
-````
-
-### How It Works
-
-* **Editor Navigation:** Because the bibliography uses a `.md` extension and `## key` headings, standard Markdown editors natively support `#` autocomplete and Ctrl/Cmd+Click jump-to-entry.
-* **Compilation:** During the build step, the compiler converts explicit and implicit citation links into their corresponding LaTeX `\cite` commands and extracts the fenced `bibtex` code blocks into a standard `.bib` file.
+Hope you enjoy this and have fun reading.
