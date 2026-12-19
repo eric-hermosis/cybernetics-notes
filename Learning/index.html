@@ -1,0 +1,1117 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../Inference/">
+      
+      
+        <link rel="next" href="../References/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Learning - Cybernetics Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#model" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Cybernetics Notes" class="md-header__button md-logo" aria-label="Cybernetics Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Cybernetics Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Learning
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Cybernetics Notes" class="md-nav__button md-logo" aria-label="Cybernetics Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Cybernetics Notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#equilibrium" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Equilibrium
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#evolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Evolution">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#evolution-of-the-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution of the Weights
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evolution-of-the-energy-moments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution of the Energy Moments
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evolution-of-internal-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution of Internal Energy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evolution-of-the-thermal-parameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution of the Thermal Parameter
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#optimization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optimization
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Optimization">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#constant-temperature" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constant temperature
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#harmonic-potential" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Harmonic potential
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exponential-cooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exponential cooling
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#relativistic-hamiltonian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relativistic Hamiltonian
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../References/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#equilibrium" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Equilibrium
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#evolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Evolution">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#evolution-of-the-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution of the Weights
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evolution-of-the-energy-moments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution of the Energy Moments
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evolution-of-internal-energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution of Internal Energy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evolution-of-the-thermal-parameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolution of the Thermal Parameter
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#optimization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optimization
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Optimization">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#constant-temperature" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constant temperature
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#harmonic-potential" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Harmonic potential
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exponential-cooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exponential cooling
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#relativistic-hamiltonian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relativistic Hamiltonian
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Learning</h1>
+
+<p>This chapter aims to develop a fundamental theory of artificial learning that explains existing optimization algorithms, facilitates their improvement and enables the creation of new ones. To this end, we make only three assumptions about a model capable of learning:</p>
+<ul>
+<li>
+<p>It can be described by a finite set of parameters.</p>
+</li>
+<li>
+<p>It is differentiable with respect to its parameters.</p>
+</li>
+<li>
+<p>It makes no assumptions about the information it ingests.</p>
+</li>
+</ul>
+<p>The theory is constructed based on the axiomatic thermodynamic framework proposed by Callen (<a href="../References/#callen_thermo">Callen H, 1985</a>). Symplectic geometry is used to describe the model’s phase space (<a href="../References/#cannas_symph">da Silva A, 2001</a>). A Hamiltonian formalism (<a href="../References/#arnold_mechanics">Arnold V, 1989</a>) is then employed to derive the model’s equations of evolution, describing how the system progresses through a succession of equilibrium states.</p>
+<p>Finally, we use these equations to re-derive established optimization algorithms, thereby validating the theory and offering a physical grounding for the learning process. This shows that algorithms like momentum-based stochastic gradient descent (<a href="../References/#bishop_dl">Bishop C &amp; Bishop H, 2024</a>) or regularization techniques like Weight Decay (<a href="../References/#krogh_weight_decay">Krogh A &amp; Hertz J, 1992</a>) emerge naturally as consequences of the proposed equations of learning.</p>
+<h2 id="model">Model</h2>
+<p>The connection between the concepts of information and entropy (<a href="../References/#baez_entropy">Baez J, 2024</a>) suggests that learning can be modeled as a thermodynamic process, where the participants, known as models, evolve based on the information they perceive.</p>
+<p>A model is a simplified representation of a system, defined by a set of parameters that determine its behavior. A specific choice of a set of parameters defines what we will call a configuration.</p>
+<p>We say that a model is differentiable if its configurations are points on a smooth differential manifold, allowing learning to be defined in terms of a parametrized curve over the manifold. (<a href="../References/#lee_smooth">Lee J, 2013</a>)</p>
+<p>On the other hand, we will only focus on models that are domain-agnostic, meaning they do not incorporate assumptions about the information they will ingest. In this way, the dynamics of their learning can be designed solely in terms of their configurations.</p>
+<h2 id="equilibrium">Equilibrium</h2>
+<p>Let's consider a differentiable model whose parameters reside in a smooth manifold <span class="arithmatex">\(\mathcal{S}\)</span>. For each dimension of the manifold, we can associate a parameter so that each configuration <span class="arithmatex">\(s \in \mathcal{S}\)</span> can be described in terms of coordinates:</p>
+<div class="arithmatex">\[
+(U, w^1, ..., w^d) \in \mathbb{R}^{d+1},
+\]</div>
+<p>where <span class="arithmatex">\(U\)</span> represents the internal energy, <span class="arithmatex">\(w^1, \dots, w^d\)</span> are extensive parameters of the model known as weights.</p>
+<p>We say that the model is in an equilibrium state (<a href="../References/#callen_thermo">Callen H, 1985</a>) if an entropy function <span class="arithmatex">\(S\)</span> can be defined over it, measured in units of information, and monotonically increasing with respect to energy, that is:</p>
+<div class="arithmatex">\[
+\frac{\partial S}{\partial U} &gt; 0.
+\]</div>
+<p>By differentiating <span class="arithmatex">\(S\)</span>, we can see how it changes under infinitesimal displacements of the configuration:</p>
+<div class="arithmatex">\[
+dS = \frac{\partial S}{\partial U} dU + \sum_{j} \frac{\partial S}{\partial w^{j}}dw^{j}.
+\]</div>
+<p>The rates of change of entropy along the directions of energy and weights give rise to the conjugate variables:</p>
+<div class="arithmatex">\[
+\beta = \frac{\partial S}{\partial U} \qquad Y_{j} = \frac{\partial S}{\partial w^{j}} \qquad j = 1,...,d.
+\]</div>
+<p>These variables are known as the intensive parameters of the model. We will refer to the <span class="arithmatex">\(\mathbf{Y}\)</span> intensive parameters as entropic moments. We can also identify the temperature <span class="arithmatex">\(T\)</span> as the reciprocal of the parameter <span class="arithmatex">\(\beta\)</span> conjugate to the energy, that is:</p>
+<div class="arithmatex">\[
+T \equiv \frac{1}{\beta} &gt; 0. 
+\]</div>
+<p>The entropy function is local, that is, it is only defined for each equilibrium state. Therefore, if one seeks to describe the states of the model over the entire state space, it is necessary to resort to the phase space (<a href="../References/#arnold_mechanics">Arnold V, 1989</a>) defined over <span class="arithmatex">\(\mathcal{S}\)</span>. </p>
+<p>The phase space is a construction over the state space that assigns to each point its cotangent space; that is, if <span class="arithmatex">\((w_0, \mathbf{w})\)</span> are coordinates of the state space, then <span class="arithmatex">\((w_0, \mathbf{w},Y^0, \mathbf{Y})\)</span> are coordinates of the phase space. Let us now consider the <span class="arithmatex">\(1\)</span>-form living in the phase space <span class="arithmatex">\(\Omega\)</span> given by:</p>
+<div class="arithmatex">\[
+\omega = \beta dU + \sum_{j} Y_{j} dw^{j} \in \Omega.
+\]</div>
+<p>This form generalizes the notion of the differential of entropy, such that the model is in an equilibrium state if there exists an entropy function <span class="arithmatex">\(S\)</span> such that:</p>
+<div class="arithmatex">\[
+\omega = dS.
+\]</div>
+<p>Expanding the exterior derivative of the differential <span class="arithmatex">\(1\)</span>-form <span class="arithmatex">\(\omega\)</span>, we obtain the differential <span class="arithmatex">\(2\)</span>-form:</p>
+<div class="arithmatex">\[
+d\omega = d\beta \wedge dU + \sum_{j} dY_{j} \wedge dw^{j},
+\]</div>
+<p>known as the symplectic form <a href="../References/#cannas_symph">da Silva A, 2001</a> and allows the phase space <span class="arithmatex">\(\Omega\)</span> to be endowed with a Hamiltonian geometric structure.</p>
+<h2 id="evolution">Evolution</h2>
+<p>For each point in the phase space, entropy is defined only for equilibrium states. This means that, to remain within the scope of a thermodynamic description, the system's evolution must occur through steps connecting equilibrium states, rather than being in equilibrium continuously. </p>
+<p>The learning curve can then be viewed as a trajectory composed of a succession of equilibrium states, which allows us to define canonical pairs over the entire manifold through Poisson brackets:</p>
+<div class="arithmatex">\[
+\{U, \beta\} = 1, \qquad \{w^{i}, Y_{j} \} = \delta^{i}_{j} \qquad \text{with } \delta^{i}_{j} = \begin{cases} 1 \quad i = j \\ 0 \quad i \neq j \end{cases} 
+\]</div>
+<p>Using this construction, we can recover an analogue of Hamilton's equations (<a href="../References/#hamilton1834">Hamilton W, 1834</a>) for thermodynamic parameters describing the evolution of the model parameters without constraints:</p>
+<div class="arithmatex">\[
+\begin{aligned}
+-h \frac{dw^{i}}{dt} = k\{w^{i}, H\} = k\frac{\partial H}{\partial Y_{i}} \qquad -h\frac{dY_{i}}{dt} = k\{Y_{i}, H  \} = -k\frac{\partial H}{\partial w^{i}}
+\\
+\\
+-h\frac{dU}{dt} = k\{U, H \} = k\frac{\partial H}{\partial \beta} \qquad -h\frac{d\beta}{dt} = k\{\beta, H\} = -k\frac{\partial H}{\partial U}
+\end{aligned}
+\]</div>
+<p>where <span class="arithmatex">\(h\)</span> is the unit of action and <span class="arithmatex">\(k\)</span> is the unit of information, which are introduced to maintain consistent units.</p>
+<p>The problem with this formulation is that it leads to dynamics in which the model evolves in closed orbits. To address this, we introduce a coupling of the intensive parameters with the temperature of the form:</p>
+<div class="arithmatex">\[
+Y_{i} = \beta X_{i} \qquad i = 1, ..., d.
+\]</div>
+<p>We will refer to the <span class="arithmatex">\(\mathbf{X}\)</span> parameters as energy moments. This coupling is not arbitrary, rather, it arises directly from the energy representation of thermodynamics:</p>
+<div class="arithmatex">\[
+dU = T dS - \sum_{j} X_{j} dw^{j}.
+\]</div>
+<p>The coupling deforms the symplectic structure that describes the geometry of the phase space. By substituting the coupling into the <span class="arithmatex">\(2\)</span>-form <span class="arithmatex">\(d\omega\)</span>, we obtain:</p>
+<div class="arithmatex">\[
+d\omega = d\beta \wedge (dU +\sum_{j}X_{j}dw^{j}) + \beta\sum_{j} dX_{j} \wedge dw^{j},
+\]</div>
+<p>which remains a non-degenerate symplectic form for <span class="arithmatex">\(\beta &gt; 0\)</span>, a condition that has already been imposed. The new Poisson brackets yield:</p>
+<div class="arithmatex">\[
+\{U, \beta \} = 1 \qquad \{w^{i}, X_{j}\} = \frac{1}{\beta} \delta^{i}_j \qquad \{U, X_{i}\} = -\frac{1}{\beta}X_{i},
+\]</div>
+<p>and their respective equations of motion are given by:</p>
+<div class="arithmatex">\[
+\begin{aligned}
+-h\frac{dw^{i}}{dt} = \frac{k}{\beta} \frac{\partial H}{\partial X_{i}} \qquad -h\frac{dX_{i}}{dt} = -\frac{k}{\beta} \frac{\partial H}{\partial w^{i}} + \frac{k X_{i}}{\beta} \frac{\partial H}{\partial U}
+\\
+\\
+-h\frac{dU}{dt} = k \frac{\partial H}{\partial \beta} - \frac{k}{\beta} \sum_{j} X_{j} \frac{\partial H}{\partial X_{j}} \qquad -h\frac{d\beta}{dt} = -k\frac{\partial H}{\partial U} 
+\end{aligned}
+\]</div>
+<p>We will refer to these as the Hermosis equations of learning. Although these equations can be obtained directly from the symplectic form, it is instructive to derive them explicitly using the properties of Poisson brackets and the transformation laws of thermodynamic variables. This approach makes the role of temperature in the evolution of each dynamical variable explicit.</p>
+<h3 id="evolution-of-the-weights">Evolution of the Weights</h3>
+<p>Since the Hamiltonian can be expressed in terms of the variables <span class="arithmatex">\(\mathbf{X}\)</span> after the change of coordinates, the derivative with respect to <span class="arithmatex">\(Y_i\)</span> must be evaluated using the chain rule: </p>
+<div class="arithmatex">\[
+\frac{\partial H}{\partial Y_{i}} = \sum_j \frac{\partial H}{\partial X_{j}} \frac{\partial X_{j}}{\partial Y_{i}}.
+\]</div>
+<p>From the relation:</p>
+<div class="arithmatex">\[
+X_j = \frac{Y_j}{\beta},
+\]</div>
+<p>we obtain:</p>
+<div class="arithmatex">\[
+\frac{\partial X_j}{\partial Y_i} = \frac{1}{\beta}\delta_{ij},
+\]</div>
+<p>where <span class="arithmatex">\(\delta_{ij}\)</span> denotes the Kronecker delta. Consequently, the sum collapses to a single term:</p>
+<div class="arithmatex">\[
+\frac{\partial H}{\partial Y_{i}} = \frac{1}{\beta} \frac{\partial H}{\partial X_{i}}.
+\]</div>
+<p>Substituting into Hamilton’s equation gives the weight evolution equation:</p>
+<div class="arithmatex">\[
+-h\frac{dw^{i}}{dt} = \frac{k}{\beta} \frac{\partial H}{\partial X_{i}}.
+\]</div>
+<h3 id="evolution-of-the-energy-moments">Evolution of the Energy Moments</h3>
+<p>Using the Leibniz rule for Poisson brackets, the bracket involving <span class="arithmatex">\(Y_i\)</span> becomes:</p>
+<div class="arithmatex">\[
+\{Y_{i}, H\} = \{\beta X_{i}, H\} = \beta\{X_{i}, H\} + X_{i}\{\beta, H\}.
+\]</div>
+<p>From the uncoupled system we have:</p>
+<div class="arithmatex">\[
+\{Y_{i}, H \} = -\frac{\partial H}{\partial w^{i}} \qquad  \{\beta, H\} = -\frac{\partial H}{\partial U},
+\]</div>
+<p>substituting these expressions yields:</p>
+<div class="arithmatex">\[
+-\frac{\partial H}{\partial w^{i}} = \beta \{X_{i}, H\} - X_{i} \frac{\partial H}{\partial U},
+\]</div>
+<p>solving for the Poisson bracket gives</p>
+<div class="arithmatex">\[
+\{X_{i}, H\} = -\frac{1}{\beta}\frac{\partial H}{\partial w^{i}} + \frac{X_{i}}{\beta} \frac{\partial H}{\partial U},
+\]</div>
+<p>substituting into Hamilton’s equation then gives the evolution equation for the momenta:</p>
+<div class="arithmatex">\[
+-h\frac{dX_{i}}{dt} = k\{X_{i}, H\} = -\frac{k}{\beta}\frac{\partial H}{\partial w^{i}} + \frac{kX_{i}}{\beta} \frac{\partial H}{\partial U}.
+\]</div>
+<h3 id="evolution-of-internal-energy">Evolution of Internal Energy</h3>
+<p>To derive the equation governing the evolution of the internal energy, we must account for the fact that the Hamiltonian may be expressed in terms of either <span class="arithmatex">\(\mathbf{Y}\)</span> or <span class="arithmatex">\(\mathbf{X}\)</span>. Using the thermodynamic identity</p>
+<div class="arithmatex">\[
+\left(\frac{\partial H}{\partial \beta} \right)_{\mathbf{Y}} =  
+\left(\frac{\partial H}{\partial \beta} \right)_{\mathbf{X}} + \sum_{j} \left(\frac{\partial H}{\partial X_{j}} \right)_{\beta, X_{i \neq j}} \left(\frac{\partial X_{j}}{\partial \beta} \right)_{\mathbf{Y}},
+\]</div>
+<p>where the subscripts indicate which parameters are held constant. This notation is common in thermodynamics and was previously omitted, as we specified at each step the symplectic form under consideration.</p>
+<p>Next, we compute the partial derivative of the momenta with respect to the parameter <span class="arithmatex">\(\beta\)</span>.  From the coupling relation:</p>
+<div class="arithmatex">\[
+X_{i}  = \frac{Y_{i}}{\beta},
+\]</div>
+<p>it follows that:</p>
+<div class="arithmatex">\[
+\frac{\partial X_{i}}{\partial \beta} = -\frac{1}{\beta^2} Y_{i} = -\frac{1}{\beta} X_{i}.
+\]</div>
+<p>Substituting into the identity yields</p>
+<div class="arithmatex">\[
+-h\frac{dU}{dt} = k\frac{\partial H}{\partial \beta} - \frac{k}{\beta} \sum_{j} \frac{\partial H}{\partial X_{j}}X_{j}.
+\]</div>
+<h3 id="evolution-of-the-thermal-parameter">Evolution of the Thermal Parameter</h3>
+<p>The remaining equation governing the evolution of <span class="arithmatex">\(\beta\)</span>,</p>
+<div class="arithmatex">\[
+-h\frac{d\beta}{dt} = -k\frac{\partial H}{\partial U},
+\]</div>
+<p>remains unchanged, since the internal energy <span class="arithmatex">\(U\)</span> is not coupled to the variables <span class="arithmatex">\(\mathbf{X}\)</span> in the same manner as <span class="arithmatex">\(\beta\)</span>.</p>
+<h2 id="integration">Integration</h2>
+<p>The presented four equations allow us to describe the learning process of a model. Since they need to be numerically integrated to perform optimization, we seek their integral form. By substituting the last equation into the second one and rearranging the terms, we obtain the evolution equation for the momenta <span class="arithmatex">\(X_i\)</span>​ as:</p>
+<div class="arithmatex">\[
+h\beta \frac{dX_{i}}{dt} + h\frac{d\beta}{dt} X_{i} = h \frac{d}{dt}(\beta X_{i}) = k\frac{\partial H}{\partial w^{i}}.
+\]</div>
+<p>Integrating over the interval <span class="arithmatex">\([t-\tau,t]\)</span>, assuming that the system is in equilibrium at the beginning and end of each step, we obtain an update rule for the momenta:</p>
+<div class="arithmatex">\[
+\beta(t) \mathbf{X}(t) = \beta(t-\tau) \mathbf{X}(t-\tau) -\int_{t-\tau}^{t} \mathbf{F}(t') dt',
+\]</div>
+<p>where <span class="arithmatex">\(\mathbf{F}\)</span> represents a generalized force, whose components are given by:</p>
+<div class="arithmatex">\[
+F_{i} = -\frac{k}{h}\frac{\partial H}{\partial w^{i}}.
+\]</div>
+<p>On the other hand, integrating the first equation over the same interval, we obtain an update rule for the weights:</p>
+<div class="arithmatex">\[
+\mathbf{w}(t) = \mathbf{w}(t-\tau) - \int_{t-\tau}^t \mathbf{v}(t')dt',
+\]</div>
+<p>where <span class="arithmatex">\(\mathbf{v}\)</span> denotes the learning velocity, with components:</p>
+<div class="arithmatex">\[
+v^{i} = \frac{k}{h\beta} \frac{\partial H}{\partial X_{i}}.
+\]</div>
+<p>This last equation tells us something important, the <span class="arithmatex">\(\beta\)</span> parameter determines the system's inertia throughout its evolution. Large values of <span class="arithmatex">\(\beta\)</span> slow down learning, while small values accelerate it.</p>
+<h2 id="optimization">Optimization</h2>
+<p>Let us now examine the connection between the proposed dynamics and the current optimization algorithms used in machine learning.</p>
+<p>In practice, a model is trained by minimizing a loss function <span class="arithmatex">\(L\)</span>, which measures the distance between a model's current state and an expected state. Drawing from classical mechanics, we propose a potential analogous to the gravitational potential:</p>
+<div class="arithmatex">\[
+V = \frac{\beta c^2}{k} L,
+\]</div>
+<p>where <span class="arithmatex">\(c\)</span> is a constant with units of energy is introduced to ensure that <span class="arithmatex">\(L\)</span> remains dimensionless. The choice of this potential is not arbitrary, it is based on the interpretation of the term <span class="arithmatex">\(\beta/k\)</span> as a thermal mass that amplifies the importance of the distance within the potential energy. Furthermore, we propose a kinetic energy in terms of a mass tensor <span class="arithmatex">\(M_{ij}\)</span>​ of the form:</p>
+<div class="arithmatex">\[
+K = \frac{1}{2} \sum_{i j} M^{ij} Y_{i} Y_{j} = \frac{\beta}{2k}\sum_{ij} g^{ij}X_{i} X_{j} = \frac{\beta}{2k} \mathbf{X}^2,
+\]</div>
+<p>where <span class="arithmatex">\(g_{ij}\)</span>​ is a dimensionless metric tensor, which we assume for now to be constant. In this way, the Hamiltonian is defined as:</p>
+<div class="arithmatex">\[
+H = \frac{\beta}{2k} \mathbf{X}^2 + \frac{\beta c^2}{k} L + E(U, \beta).
+\]</div>
+<p>Here <span class="arithmatex">\(E\)</span> is a function of the temperature, enabling us to specify an arbitrary thermal profile. Under this Hamiltonian, the velocity components are given by:</p>
+<div class="arithmatex">\[
+v^{i} = \frac{k}{h\beta} \frac{\partial H}{\partial X_{i}} = \frac{1}{h} X^{i}, \qquad  X^{i} = \sum_{j}g^{ij}X_j.
+\]</div>
+<p>Applying an Euler discretization over discrete equilibrium steps, the weight update rule can be approximated as:</p>
+<div class="arithmatex">\[
+\mathbf{w}(t) \approx \mathbf{w}(t-\tau) - \frac{\tau}{h} \mathbf{X}(t).
+\]</div>
+<p>On the other hand, the generalized force driving the learning process has the following components:</p>
+<div class="arithmatex">\[
+F_{i} = -\frac{\beta c^2}{h} \frac{\partial L}{\partial w^{i}}.
+\]</div>
+<p>By evaluating them performing the integration, we arrive at an expression for the impulse as a function of the loss gradient:</p>
+<div class="arithmatex">\[
+\mathbf{I}(t) = -\int_{t-\tau}^t\mathbf{F}(t') dt' = \frac{c^2}{h} \nabla L \int_{t-\tau}^t \beta(t')dt'. 
+\]</div>
+<p>Substituting into the momenta update rule, we obtain:</p>
+<div class="arithmatex">\[
+\mathbf{X}(t) = \frac{\beta(t-\tau)}{\beta(t)}    \mathbf{X}(t-\tau) + \frac{c^2}{h} \left( \frac{1}{\beta(t)} \int_{t-\tau}^t \beta(t') dt'\right ) \nabla L,
+\]</div>
+<p>this tells us that the momenta are updated in terms of time averages of the thermal mass.</p>
+<h3 id="constant-temperature">Constant temperature</h3>
+<p>Assuming a constant temperature, that is, a constant thermal mass:</p>
+<div class="arithmatex">\[
+\beta(t) = \beta,
+\]</div>
+<p>we obtain a constant impulse that depends on the step size:</p>
+<div class="arithmatex">\[
+\mathbf{I}(t) = \frac{\beta c^2}{h} \nabla L \int_{t-\tau}^t dt' =  \frac{\tau c^2}{h}\beta \nabla L,
+\]</div>
+<p>and the update rule will be a historical accumulation of the loss gradient:</p>
+<div class="arithmatex">\[
+\mathbf{X}(t) = \mathbf{X}(t-\tau) + \frac{\tau c^2}{h} \nabla L.
+\]</div>
+<p>Under a suitable reparameterization, we recover the update rule of gradient descent with momentum in the absence of friction. (<a href="../References/#bishop_dl">Bishop C &amp; Bishop H, 2024</a>):</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\mathbf{X}(t) = \mathbf{X}(t-\tau) +  \zeta \nabla L
+\\
+\\
+\mathbf{w}(t) \approx \mathbf{w}(t-\tau) - \eta \mathbf{X}(t)
+\end{aligned}
+\]</div>
+<p>where <span class="arithmatex">\(\eta\)</span> is the learning rate and <span class="arithmatex">\(\zeta\)</span> controls the influence of the loss gradient on the momentum.</p>
+<h3 id="harmonic-potential">Harmonic potential</h3>
+<p>By adding a harmonic potential to the Hamiltonian such that:</p>
+<div class="arithmatex">\[
+H = \frac{\beta}{2k} \mathbf{X}^2 + \frac{\lambda}{2} \mathbf{w}^2 + V,
+\]</div>
+<p>the generalized force now includes a term consistent with that used in gradient descent with weight decay (<a href="../References/#krogh_weight_decay">Krogh A &amp; Hertz J, 1992</a>), which proposes adding a term <span class="arithmatex">\(\lambda \mathbf{w}\)</span> to the loss gradient. This is because an extra term is now added to the force:</p>
+<div class="arithmatex">\[
+F_{i}' = -\frac{k}{h} \lambda w_{i}.
+\]</div>
+<p>Further physical explanations of the underlying mechanism, as well as  corrections for this, are deferred to future versions of this section.</p>
+<h3 id="exponential-cooling">Exponential cooling</h3>
+<p>Assuming that the system temperature decreases to zero exponentially, that is, an exponentially growing thermal mass, </p>
+<div class="arithmatex">\[
+\beta(t) = \beta e^{\gamma t},
+\]</div>
+<p>we obtain an impulse given by:</p>
+<div class="arithmatex">\[
+\mathbf{I}(t) = \frac{\beta c^2}{h} \nabla L \int_{t-\tau}^t e^{\gamma t'} dt' = \frac{c^2}{h} \frac{1-e^{-\gamma \tau}}{\gamma} \beta e^{\gamma t} \nabla L,
+\]</div>
+<p>then, momentum will be an exponential moving average (<a href="../References/#brown_expsmooth">Brown R, 1956</a>) of the loss gradient:</p>
+<div class="arithmatex">\[
+\mathbf{X}(t) = e^{-\gamma \tau} \mathbf{X}(t-\tau) + \frac{1-e^{-\gamma \tau}}{\gamma} \frac{c^2}{h} \nabla L.
+\]</div>
+<p>The exponential moving average is biased toward zero at early times due to its initialization, therefore, a bias correction factor should be applied (<a href="../References/#kingma_adam">Kingma D &amp; Ba J, 2014</a>):</p>
+<div class="arithmatex">\[
+\hat{\mathbf{X}}(t) = \frac{\mathbf{X}(t)}{1-e^{-\gamma t}},
+\]</div>
+<p>under reparameterization, this recovers the gradient descent with momentum and friction (<a href="../References/#bottou_sgd">Léon Bottou, 2010</a>):</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\mathbf{X}(t) = \mu \mathbf{X}(t-\tau) + (1-\mu) \zeta \nabla L 
+\\
+\\
+\mathbf{w}(t) = \mathbf{w}(t-\tau) - \eta \mathbf{X}(t)
+\end{aligned}
+\]</div>
+<p>Most implementations of <span class="arithmatex">\(\text{SGD}\)</span> with momentum ignore the <span class="arithmatex">\(\gamma\)</span> parameter and omit the bias correction.</p>
+<h3 id="relativistic-hamiltonian">Relativistic Hamiltonian</h3>
+<p>Lastly, we adopt a Hamiltonian incorporating relativistic kinetic energy, given by:</p>
+<div class="arithmatex">\[
+H = \sqrt{\mathbf{X}^2 + \frac{k^2}{\beta^2}} + V + E(U, \beta).
+\]</div>
+<p>This Hamiltonian is a generalization of the previous one, since for small momenta <span class="arithmatex">\(|\mathbf{X}| \ll k/\beta\)</span>, the kinetic energy can be approximated as follows:</p>
+<div class="arithmatex">\[
+\sqrt{\mathbf{X}^2+\frac{k^2}{\beta^2}} = \frac{k}{\beta} \sqrt{\frac{\beta^2}{k^2}\mathbf{X}^2 + 1} \approx \frac{k}{\beta} + \frac{\beta}{2k}\mathbf{X}^2 - \frac{\beta^3 (\mathbf{X}^2)^2}{8k^3} + \cdots
+\]</div>
+<p>where the first term, <span class="arithmatex">\(kT\)</span>, corresponds to a rest energy, while higher-order terms are typically discarded. However, recent work on physics-inspired optimizers (<a href="../References/#vaidhyanathan_vradam">Vaidhyanathan P et al., 2025</a>) has shown that retaining higher-order terms in the series can enhance optimization. Under a relativistic regime, the learning velocity will then be:</p>
+<div class="arithmatex">\[
+v^{i} = \frac{k}{h\beta} \frac{\partial H}{\partial X_{i}} =  \frac{k}{h\beta}  \frac{X^{i}}{ \sqrt{\mathbf{X}^2 + k^2/\beta^2}} = \frac{1}{h} \frac{X^{i}}{\sqrt{\beta^2\mathbf{X}^2/k^2 + 1}}.
+\]</div>
+<p>If we consider <span class="arithmatex">\(\beta(t) = \beta\)</span> to be constant, we recover the relativistic gradient descent (<a href="../References/#franca_conformal">França G et al., 2019</a>), which proposes weight updates of the form:</p>
+<div class="arithmatex">\[
+\mathbf{w}(t) = \mathbf{w}(t-\tau) - \eta \frac{\mathbf{X}}{ \sqrt{\mathbf{X}^2 + k^2/\beta^2}},
+\]</div>
+<p>however, considering <span class="arithmatex">\(\beta(t) = \beta e^{\gamma t}\)</span>, we observe that <span class="arithmatex">\(\mathbf{v} \rightarrow 0\)</span> rapidly and the system ceases to learn. This is not an error in the theory, rather, it is due to the fact that we are working under a classical approximation in which the potential is considered decoupled from the metric tensor.</p>
+<p>The work of Guskov and Vanchurin on covariant gradient descent (<a href="../References/#guskov_covariant">Guskov D &amp; Vanchurin V, 2025</a>) suggests that by embedding the potential into the metric tensor, one can recover adaptive momentum-based optimizers such as <span class="arithmatex">\(\text{Adam}\)</span> (<a href="../References/#kingma_adam">Kingma D &amp; Ba J, 2014</a>) and, as a specific case, the <span class="arithmatex">\(\text{RMSProp}\)</span> optimizer (<a href="../References/#hinton_nn">Hinton G, 2012</a>). Verifying this correspondence explicitly within the current theoretical framework remains as future work.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>The proposed formalism demonstrates that a Hamiltonian framework can recover the majority of current optimization algorithms. This approach moves beyond purely heuristic updates, offering a clear physical interpretation where:</p>
+<ul>
+<li>
+<p>The loss function plays the same role as distance in determining gravitational potentials.</p>
+</li>
+<li>
+<p>Temperature acts as an effective mass, weighting the importance of these distances.</p>
+</li>
+<li>
+<p>Phase space convergence is driven by the evolution of internal energy.</p>
+</li>
+</ul>
+<p>These results lay the groundwork for a new class of physically-informed optimizers. By identifying where current classical approximations fail, such as the decoupling of the potential from the metric tensor, we open new avenues for incorporating covariant and relativistic dynamics into machine learning, potentially leading to more stable and faster convergence in complex loss landscapes.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

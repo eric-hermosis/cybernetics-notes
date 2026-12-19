@@ -1,0 +1,1083 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../Introduction/">
+      
+      
+        <link rel="next" href="../Learning/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Inference - Cybernetics Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#model" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Cybernetics Notes" class="md-header__button md-logo" aria-label="Cybernetics Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Cybernetics Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Inference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Cybernetics Notes" class="md-nav__button md-logo" aria-label="Cybernetics Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Cybernetics Notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inference
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#equilibrium" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Equilibrium
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#activation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#excitationinhibition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Excitation–Inhibition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#attention" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attention
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../References/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#equilibrium" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Equilibrium
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#activation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#excitationinhibition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Excitation–Inhibition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#attention" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attention
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="model">Model</h1>
+<p>A model is a simplified representation of a system, defined by a set of parameters that determine its behavior. A specific choice of parameters represents what we will call a configuration.</p>
+<p>Consider the case of neurons, which are systems composed of multiple interacting physical and chemical components that integrate signals and produce responses in a nontrivial manner. Computationally describing a real neuron would be an extremely complex task and goes beyond the scope of this work. We will therefore limit ourselves to describing only idealized neuron models, which we will refer to as artificial neurons.</p>
+<p>The simplest form of an artificial neuron is the perceptron, which can be described in terms of <span class="arithmatex">\(d\)</span> parameters <span class="arithmatex">\(w^1, w^2, ..., w^d\)</span>, called synaptic weights, that allow the signals it integrates to be weighted. The number <span class="arithmatex">\(d\)</span> is known as the model dimension.</p>
+<p>We can extend the perceptron to a thermodynamic model by considering an additional parameter <span class="arithmatex">\(U\)</span>, representing the internal energy of the neuron. With this new parameter, a perceptron configuration can be represented in terms of coordinates:</p>
+<div class="arithmatex">\[
+(U, w^1, ..., w^d) \in \mathbb{R}^{d+1},
+\]</div>
+<p>where the components of <span class="arithmatex">\(\mathbf{w}\)</span> represent the synaptic weights of the neuron, and <span class="arithmatex">\(U\)</span> represents an internal energy that can be considered a hidden additional parameter of the model.</p>
+<p>To build a consistent thermodynamic framework, it is necessary to define the notion of equilibrium.</p>
+<h2 id="equilibrium">Equilibrium</h2>
+<p>We say that a model is in an equilibrium configuration if we can assign it an entropy function <span class="arithmatex">\(S\)</span> of the parameters with the following properties:</p>
+<ul>
+<li><strong>Extensivity</strong>: If we consider a system composed of two models, identified as <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span>, with entropy functions <span class="arithmatex">\(S_A\)</span>​ and <span class="arithmatex">\(S_B\)</span>​, then the entropy of the combined system is:</li>
+</ul>
+<div class="arithmatex">\[
+S_{A \cup B} = S_A + S_B.
+\]</div>
+<ul>
+<li><strong>Differentiability and monotonicity</strong>: The entropy is differentiable and monotonically increasing with respect to energy. The rate of change of entropy is always positive with increasing energy, which can be expressed as:</li>
+</ul>
+<div class="arithmatex">\[
+\frac{\partial S}{\partial U} &gt; 0.
+\]</div>
+<ul>
+<li><strong>Maximization in the absence of constraints</strong>: The parameter values taken in the absence of constraints are those that maximize entropy. Consequently, a system is in thermodynamic equilibrium when the following conditions are satisfied:</li>
+</ul>
+<div class="arithmatex">\[
+\delta S = 0, \qquad \delta^2 S &lt; 0,
+\]</div>
+<p>where <span class="arithmatex">\(\delta S\)</span> corresponds to a virtual displacement of the entropy function. This property is known as the principle of maximum entropy.</p>
+<p>These are the postulates proposed by B. Callen (<a href="../References/#callen1985thermodynamics">Callen, 1985</a>), which establish the fundamental conditions for a system to be in thermodynamic equilibrium.</p>
+<p>The second property implies that the rate of change of entropy with respect to internal energy defines strictly positive slopes, which allows the definition of an intensive parameter representing the angle of these slopes, given by:</p>
+<div class="arithmatex">\[
+\beta = \frac{\partial S}{\partial U}, \qquad \beta &gt; 0,
+\]</div>
+<p>where the <span class="arithmatex">\(\beta\)</span> parameter can be interpreted as the reciprocal of a temperature, that is, it is possible to define a temperature <span class="arithmatex">\(T\)</span> for the model as:</p>
+<div class="arithmatex">\[
+T \equiv \frac{1}{\beta} &gt; 0.
+\]</div>
+<p>This formalism allows us to describe a neuron as an isolated system in equilibrium in terms of its weights and a fixed internal energy. However, we are interested in modeling how it behaves under energy exchanges, so it is necessary to extend the concept of equilibrium to systems in contact with different energy sources, in particular, those known as reservoirs.</p>
+<p>Suppose the model is in equilibrium in contact with a reservoir with internal energy <span class="arithmatex">\(U_R\)</span>​ and an entropy function <span class="arithmatex">\(S_R\)</span>​. Since energy must be conserved, a virtual displacement of energy in the reservoir implies an opposite virtual displacement in the energy of the model, that is.:</p>
+<div class="arithmatex">\[
+\delta U_R = -\delta U.
+\]</div>
+<p>The extensivity property of entropy tells us that the entropy of the system and the reservoir is equal to the sum of their respective entropies. Furthermore, by the principle of maximum entropy, virtual displacements in the system’s energy produce no change in the total entropy. This implies:</p>
+<div class="arithmatex">\[
+\delta S + \delta S_R = (\beta-\beta_R) \delta U = 0,
+\]</div>
+<p>where <span class="arithmatex">\(\beta_R\)</span>​ is the thermal parameter of the reservoir. Equilibrium is reached when the thermal parameters of the system and reservoir coincide:</p>
+<div class="arithmatex">\[
+\beta = \beta_R.
+\]</div>
+<p>This allows us to state that a model in contact with an energy reservoir is in equilibrium if both are at the same temperature. For this reason, we will refer to energy reservoirs as thermal baths.</p>
+<p>Placing a neuron in a thermal bath allows us to describe its configurations at constant temperature. In this way, we can model energy fluctuations without breaking equilibrium. If we approximate the entropy surface to first order around a point <span class="arithmatex">\(U_0\)</span>​ associated with a configuration <span class="arithmatex">\((U, \mathbf{w})\)</span>, we obtain the tangent-plane equation:</p>
+<div class="arithmatex">\[
+S(U, \mathbf{w}) \approx S(U_0,\mathbf{w}) + \beta(U-U_0) = \Phi(\beta, \mathbf{w}) + \beta U,
+\]</div>
+<p>where <span class="arithmatex">\(\Phi(\beta, \mathbf{w})\)</span> is the Massieu potential, also known as free entropy, representing the intersection of the tangent plane with the origin:</p>
+<div class="arithmatex">\[
+\Phi(\beta, \mathbf{w}) = S(U,\mathbf{w}) - \beta U.
+\]</div>
+<p>This potential is a Legendre transform that allows us to describe the model in terms of the parameter <span class="arithmatex">\(\beta\)</span> instead of the internal energy <span class="arithmatex">\(U\)</span>. Under this description, equilibrium is no longer characterized by a maximum of entropy <span class="arithmatex">\(S\)</span>, but by a maximum of the Massieu potential:</p>
+<div class="arithmatex">\[
+\delta \Phi = 0, \qquad \delta^2 \Phi &lt; 0
+\]</div>
+<p>Thus, the free entropy provides the necessary constraints to describe the equilibrium of a model immersed in a thermal bath with a temperature controlled by the environment, with internal energy that can undergo variations.</p>
+<h2 id="integration">Integration</h2>
+<p>The signals integrated by a perceptron must carry both energy and information. If they don't carry energy, then, they won't be able to produce a physically distinguishable change in the model, and if they don't carry information, the physical change will be distinguishable but irrelevant.</p>
+<p>If we require that the signals carry energy, their integration must produce an increase <span class="arithmatex">\(\delta U\)</span> in the internal energy of the model and a corresponding variation in entropy. If this variation is small, it can be expanded to first order as:</p>
+<div class="arithmatex">\[
+S(U+\delta U, \mathbf{w}) \approx S(U, \mathbf{w}) + \beta \delta U.
+\]</div>
+<p>Substituting this expression into the free entropy, we see that the latter remains approximately constant under small energy variations:</p>
+<div class="arithmatex">\[
+\Phi(\beta, \mathbf{w}) = S(U + \delta U,\mathbf{w}) - \beta (U + \delta U) \approx S(U, \mathbf{w}) - \beta U.
+\]</div>
+<p>This allows us to assert that if the energy carried by the signals is sufficiently small, the perceptron can be described as if it were in equilibrium, since the condition</p>
+<div class="arithmatex">\[
+\delta \Phi \approx 0
+\]</div>
+<p>is satisfied at all times. If we require that the signals carry information, then they must necessarily be associated with a probability measure, since it is uncertainty that constitutes the origin of information, according to Shannon (<a href="../References/#shannon1948mathematical">Shannon, 1948</a>).</p>
+<p>The integration of signals precedes the perceptron’s response, known as activation. We will now show that if activation is described as an irreversible process, associated with entropy production and an energetic cost, then within an equilibrium model, an activation event can be characterized in terms of a probability. From this description, it is possible to recover a family of functions currently used to model the activation of neurons in an artificial neural network.</p>
+<h2 id="activation">Activation</h2>
+<p>According to McCulloch and Pitts (<a href="../References/#mcculloch1943logical">McCulloch &amp; Pitts, 1943</a>), the activation of an artificial neuron results from comparing the total contribution of the integrated signals to a threshold. If this quantity exceeds the threshold, the unit produces a response, otherwise, it remains inactive.</p>
+<p>This idea of threshold-based decision-making can be related to Maxwell’s demon (<a href="../References/#maxwell1871theory">Maxwell, 1871</a>), a hypothetical entity introduced by James Clerk Maxwell to illustrate the connection between information and physical processes.</p>
+<p>Maxwell’s demon is conceived as an entity capable of observing the microscopic state of a gas and acting selectively on a gate between two compartments, allowing only particles with higher energy to pass. As a consequence, the system would appear to evolve toward a state of lower entropy without performing work, which would seem to violate the second law of thermodynamics.</p>
+<p>The apparent inconsistency arises from the fact that Maxwell ignored the entropy associated with the information generated by each decision. This issue is partially resolved by the mathematical theory of information developed by Claude E. Shannon (<a href="../References/#shannon1948mathematical">Shannon, 1948</a>), which quantifies the reduction of uncertainty produced by an observation or decision. The physical resolution of the problem is completed by Landauer’s principle, formulated by Rolf Landauer (<a href="../References/#landauer1961irreversibility">Landauer, 1961</a>), which states that erasing information necessarily entails an increase in entropy.</p>
+<p>Landauer shows that the apparent decrease in entropy due to a decision is compensated by an increase in entropy elsewhere in the system. In this way, Maxwell’s demon does not violate the second law of thermodynamics. Let us now see how this idea can be applied to the activation mechanism proposed by Rosenblatt.</p>
+<p>Suppose that the activation of a unit is a binary event with probability <span class="arithmatex">\(p\)</span> of occurring. According to Shannon, the information contributed by the occurrence of this event is:</p>
+<div class="arithmatex">\[
+I = -k \log p,  
+\]</div>
+<p>where <span class="arithmatex">\(k\)</span> is a constant that sets the units of information. This quantity measures the reduction in uncertainty in the decision resulting from the comparison with the threshold.</p>
+<p>On the other hand, the non-occurrence of the event also constitutes an event and, as such, contributes information.</p>
+<p>In order to describe the neuron in a deterministic framework, we are interested in the average behavior over many realizations. The expected value of the information contributed by a model due to its activation and its complement is:</p>
+<div class="arithmatex">\[
+\langle I \rangle = - k \big[ p \log p + (1-p) \log(1-p) \big].
+\]</div>
+<p>Despite the negative sign, the expected value of the information is always non-negative and coincides with Shannon entropy.</p>
+<figure id="fig:entropy_plot_en">
+<p><img alt="Expected information as a function of event probability" src="../assets/entropy_plot_en.svg" /></p>
+<figcaption><strong><a href="../assets/entropy_plot_en.svg">Figure 1:</a></strong> Expected value of information <span class="arithmatex">\(\langle I \rangle\)</span> in units of <span class="arithmatex">\(k\)</span> as a function of the probability <span class="arithmatex">\(p\)</span> of event occurrence.</figcaption>
+</figure>
+<p>Figure <a href="../assets/entropy_plot_en.svg">1</a> shows that the expected value of information is symmetric with respect to <span class="arithmatex">\(p = 1/2\)</span>, where entropy reaches its maximum. This reflects that uncertainty is highest when both outcomes are equally likely. At the extremes, the expected information tends to zero, indicating that when the outcome is practically certain, the information provided is minimal.</p>
+<p>According to Landauer, information is not an abstract entity free of physical cost, which implies a minimum production of entropy, corresponding to an increase such that:</p>
+<div class="arithmatex">\[
+\langle \Delta S \rangle \ge \langle I \rangle  
+\]</div>
+<p>Furthermore, if the activation event is associated with an energy cost <span class="arithmatex">\(E\)</span>, then the perceptron incurs an expected energy expenditure:</p>
+<div class="arithmatex">\[
+\langle E \rangle = p E  
+\]</div>
+<p>This quantity can be interpreted as work performed by the model, and it provides an upper bound on the expected decrease in its internal energy such that:</p>
+<div class="arithmatex">\[
+\langle \Delta U \rangle \le -\langle E \rangle  
+\]</div>
+<p>By taking the expected values of the changes in entropy and internal energy associated with an activation event, we impose a mean-field value to the free entropy after the occurrence of the mentioned events:</p>
+<div class="arithmatex">\[
+\Phi = S + \langle \Delta S \rangle - \beta (U + \langle \Delta U\rangle).
+\]</div>
+<p>Substituting these quantities into the free entropy expression yields the inequality:</p>
+<div class="arithmatex">\[
+\Phi \ge S - k \big[ p \log p + (1-p) \log(1-p) \big] - \beta (U - p E)  
+\]</div>
+<p>which provides a deterministic, mean-field bound for the neuron’s free entropy in terms of the activation probability <span class="arithmatex">\(p\)</span>, the energy cost <span class="arithmatex">\(E\)</span>, and the thermal parameter <span class="arithmatex">\(\beta\)</span>. Under the assumption that the model is in equilibrium, the free entropy satisfies the condition:</p>
+<div class="arithmatex">\[
+\delta \Phi \approx 0,
+\]</div>
+<p>in any given direction, both before and after the activation event. This implies that virtual displacements in the free entropy due to changes in the activation probability are negligible, that is:</p>
+<div class="arithmatex">\[
+\frac{\delta \Phi}{\delta p} \approx 0.
+\]</div>
+<p>This translates to the approximate condition:</p>
+<div class="arithmatex">\[
+-k \log \left( \frac{p}{1-p} \right) + \beta E \lesssim 0,  
+\]</div>
+<p>where the symbol <span class="arithmatex">\(\lesssim\)</span> indicates an approximate equality valid to first order around equilibrium, reflecting small fluctuations in the stochastic activation event.</p>
+<p>This condition is satisfied only when the activation probability is determined by a balance between the energy cost <span class="arithmatex">\(E\)</span> and the thermal parameter <span class="arithmatex">\(\beta\)</span>, giving rise to a dependency of the form:</p>
+<div class="arithmatex">\[  
+p \gtrsim \frac{\exp\left(\frac{\beta}{k} E\right)}{1 + \exp\left(\frac{\beta}{k} E\right)} = \frac{1}{1 + \exp\left(-\frac{\beta}{k} E\right)}.
+\]</div>
+<p>The resulting expression shows that the probability of an activation event is bounded by a sigmoidal relation, with equality in the ideal case.</p>
+<figure id="fig:probability_plot_en">
+<p><img alt="Activation probability of an ideal neuron at equilibrium" src="../assets/probability_plot_en.svg" /></p>
+<figcaption><strong><a href="../assets/probability_plot_en.svg">Figure 2:</a></strong> Activation probability <span class="arithmatex">\(p\)</span> as a function of <span class="arithmatex">\(\beta E / k\)</span> for an ideal neuron in thermodynamic equilibrium.</figcaption>
+</figure>
+<p>Figure <a href="../assets/probability_plot_en.svg">2</a> shows the activation probability <span class="arithmatex">\(p\)</span> for the ideal case. The point <span class="arithmatex">\(\beta E / k = 1/2\)</span> corresponds to the regime of maximum uncertainty, where both outcomes are equally probable.</p>
+<p>In this way, the logistic regression naturally emerges from the thermodynamic equilibrium condition, and the perceptron is able to make a binary decision and generate a response based not only on its internal energy but also on its temperature as evidence.</p>
+<p>The latter plays a role in the degree of determinism of the decision. In the low-temperature limit, thermal fluctuations are negligible and the activation probability approaches a deterministic behavior. In contrast, at high temperatures, fluctuations lead to a stochastic regime in which activation is smoothly distributed between both states, and the decision becomes inherently probabilistic.</p>
+<figure id="fig:sigmoid_temperature_sweep_en">
+<p><img alt="Activation probability versus energy at different temperatures" src="../assets/sigmoid_temperature_sweep_en.svg" /></p>
+<figcaption><strong><a href="../assets/sigmoid_temperature_sweep_en.svg">Figure 3:</a></strong> Activation probability <span class="arithmatex">\(p\)</span> as a function of energy <span class="arithmatex">\(E\)</span> for different temperature values. Curves corresponding to high <span class="arithmatex">\(\beta\)</span> values (low temperatures) are shown in cool colors, while curves for low <span class="arithmatex">\(\beta\)</span> values (high temperatures) are shown in warm colors.</figcaption>
+</figure>
+<p>Figure <a href="../assets/sigmoid_temperature_sweep_en.svg">3</a> shows the activation probability <span class="arithmatex">\(p\)</span> is plotted as a function of energy <span class="arithmatex">\(E\)</span> for different temperatures. High <span class="arithmatex">\(\beta\)</span> values correspond to low temperatures, where the perceptron exhibits strongly deterministic decisions. In contrast, low <span class="arithmatex">\(\beta\)</span> values correspond to high temperatures, shown in warm colors (yellow and light green) exhibit stochastic behavior, reflecting a higher degree of indecision in the response.</p>
+<p>Based on these observations, it is convenient to define the activation potential as the dimensionless quantity:</p>
+<div class="arithmatex">\[  
+z \equiv \frac{\beta}{k} E.
+\]</div>
+<p>This potential summarizes all relevant information required to generate an activation event, as it incorporates both the energy cost associated with the event and the influence of temperature on the decision process. </p>
+<p>In this way, if the neuron reaches a value <span class="arithmatex">\(z\)</span> of the activation potential during integration, the probability of activation is determined by the sigmoid function:</p>
+<div class="arithmatex">\[  
+\sigma(z) = \frac{1}{1+\exp(-z)} = \text{Sigmoid}(z).
+\]</div>
+<p>If the neuron’s response is proportional to the activation potential <span class="arithmatex">\(z\)</span>, the expected value of the response defines an action potential <span class="arithmatex">\(a\)</span>, whose value is given by the activation function known as <span class="arithmatex">\(\text{SiLU}\)</span> (Sigmoid Linear Unit  (<a href="../References/#elfwing2018sigmoid">Elfwing et al., 2018</a>)):</p>
+<div class="arithmatex">\[
+a = z \sigma(z) = \frac{z}{1+\exp(-z)} = \text{SiLU}(z).  
+\]</div>
+<p>Alternatively, if the response is proportional to a value <span class="arithmatex">\(x\)</span> and a parameter <span class="arithmatex">\(\gamma \propto \beta\)</span> such that <span class="arithmatex">\(z = \gamma x\)</span>, the action potential is described by the <span class="arithmatex">\(\text{Swish}_{\gamma}\)</span> family (Sigmoid-weighted Linear Unit (<a href="../References/#ramachandran2017swish">Ramachandran et al., 2017</a>)):</p>
+<div class="arithmatex">\[
+a = \frac{x}{1+\exp(-\gamma x)} = \text{Swish}_{\gamma}(x).  
+\]</div>
+<p>This family of functions interpolates between smooth and stochastic regimes for different <span class="arithmatex">\(\gamma\)</span> values. In the limit <span class="arithmatex">\(\gamma \rightarrow \infty\)</span>, we obtain a deterministic action potential of the form:</p>
+<div class="arithmatex">\[
+\lim_{\gamma \rightarrow \infty} a =  
+\begin{cases}  
+0 &amp; x &lt; 0 \\  
+x/2 &amp; x = 0 \\  
+x &amp; x &gt; 0  
+\end{cases} 
+\]</div>
+<p>Ignoring the <span class="arithmatex">\(x = 0\)</span> case, which has zero probability for continuous potentials in a neural network, the relevant limit reduces to the <span class="arithmatex">\(\text{ReLU}\)</span> (Rectified Linear Unit (<a href="../References/#nair2010relu">Nair &amp; Hinton, 2010</a>)) activation function:</p>
+<div class="arithmatex">\[ 
+a = \max(0,x) = \text{ReLU}(x).
+\]</div>
+<p>This shows that, assuming thermal equilibrium and small energy variations, neuronal activation can be described in a unified way through well-known activation functions.</p>
+<figure id="fig:swish_to_relu_thermal_limit_en">
+<p><img alt="Swish activation curves approaching the ReLU limit" src="../assets/swish_to_relu_thermal_limit_en.svg" /></p>
+<figcaption><strong><a href="../assets/swish_to_relu_thermal_limit_en.svg">Figure 4:</a></strong> Action potential <span class="arithmatex">\(a\)</span> as a function of activation potential <span class="arithmatex">\(x\)</span> for the Swish family at different temperatures. Curves corresponding to high <span class="arithmatex">\(\gamma\)</span> values are shown in cool colors (green and dark blue), while curves for low <span class="arithmatex">\(\gamma\)</span> values are shown in warm colors (yellow and light green). The case <span class="arithmatex">\(\gamma = 1\)</span> corresponds to the <span class="arithmatex">\(\text{SiLU}\)</span> function, and the <span class="arithmatex">\(\text{ReLU}\)</span> limit is indicated in black.</figcaption>
+</figure>
+<p>The figure <a href="../assets/swish_to_relu_thermal_limit_en.svg">4</a> shows how the <span class="arithmatex">\(\text{SiLU}\)</span> function is recovered as a particular case of the <span class="arithmatex">\(\text{Swish}_{\gamma}\)</span> family. The thermal limit is reached quickly for <span class="arithmatex">\(\gamma &gt; 1\)</span>, producing the <span class="arithmatex">\(\text{ReLU}\)</span> activation function.</p>
+<p>If the statistical model of activation is changed, different activation functions emerge. For example, modeling the system with Gaussian noise produces the <span class="arithmatex">\(\text{GELU}\)</span> (Gaussian Error Linear Unit (<a href="../References/#hendrycks2016gelu">Hendrycks &amp; Gimpel, 2016</a>)) activation function:</p>
+<div class="arithmatex">\[
+a = x F(x) = \text{GELU}(x),
+\]</div>
+<p>where <span class="arithmatex">\(F\)</span> is the cumulative distribution function of a standard normal. A complete description of this function can be achieved with the theory of fluctuations but is beyond the scope of this work.</p>
+<p>Moreover, the response does not necessarily have to be proportional to the activation potential. This is the case of the recently popularized <span class="arithmatex">\(\text{GLU}\)</span> (Gated Linear Units (<a href="../References/#dauphin2017glu">Dauphin et al., 2017</a>)), where the expected value of the response is described as:</p>
+<div class="arithmatex">\[
+a = v \sigma(z) = \text{GLU}(v,z) ,
+\]</div>
+<p>where <span class="arithmatex">\(v\)</span> is a separate integrated quantity and <span class="arithmatex">\(\sigma\)</span> is the sigmoid function. In this way, the activation acts as a gating mechanism, deciding whether a signal passes through.</p>
+<p>The activation functions derived here cover most of those currently used to describe neuronal activation in modern neural network architectures, including sequence-transformer models.</p>
+<p>Within the framework developed in this work, activation functions that emerge directly from the statistical and thermodynamic principles governing canonical machines will be referred to as hermotic activation functions. These functions arise from the equilibrium and variational structure of the model, rather than from heuristic architectural choices.</p>
+<p>However, some activation functions do not appear to be directly derivable from the principles presented. An example is <span class="arithmatex">\(\text{GLU}\)</span> variants, which have become standard in sequence transformers. Recent work <em>“GLU Variants Improve Transformer ”</em> (<a href="../References/#shazeer2020glu">Shazeer, 2020</a>) shows that replacing the sigmoid in <span class="arithmatex">\(\text{GLU}\)</span> with other activation functions can significantly improve performance. That is, it proposes an activation of the form:</p>
+<div class="arithmatex">\[
+a = v z \sigma(z) .
+\]</div>
+<p>This approach improves results for the previously derived functions, namely <span class="arithmatex">\(\text{SiLU}\)</span>, <span class="arithmatex">\(\text{ReLU}\)</span>, and <span class="arithmatex">\(\text{GELU}\)</span>. The author acknowledges that the formal reason for their success is unknown.</p>
+<p>While a formal explanation of these architectures is outside the scope of this work, we make a key observation: the activation mechanism described in this section is insufficient to capture some behaviors of the model.</p>
+<p>This limitation motivates the development of new activation models based on the variational formalism proposed here. In the next section, we propose an extension of the activation mechanism as an alternative to <span class="arithmatex">\(\text{GLU}\)</span> variants, derived from variational principles and inspired by biological mechanisms.</p>
+<h2 id="excitationinhibition">Excitation–Inhibition</h2>
+<p>In a synapse, signal transmission depends both on the neurotransmitter release induced by the presynaptic action potential and on the nature of the postsynaptic receptor. In the postsynaptic neuron, depolarizations due to excitatory signals or hyperpolarizations due to inhibitory signals can occur (<a href="../References/#dayan2001theoretical">Dayan &amp; Abbott, 2001</a>).</p>
+<p>We can model the postsynaptic response in energetic terms, associating excitatory states with decreases in internal energy due to the work performed during depolarization, and inhibitory states with increases in internal energy associated with hyperpolarization.</p>
+<p>Now, suppose that during activation, there is not only a probability <span class="arithmatex">\(p_+\)</span> that the model undergoes an energy consumption <span class="arithmatex">\(E\)</span> but also a probability <span class="arithmatex">\(p_-\)</span> that the model increases its energy by the same magnitude due to a response, generating an inhibitory signal. Considering only these two responses, the expected value of the net energy change in the unit is:</p>
+<div class="arithmatex">\[
+\langle E \rangle = p_+ E - p_- E  ,
+\]</div>
+<p>subject to the normalization condition <span class="arithmatex">\(p_+ + p_- = 1\)</span>. Given these probabilities, the expected information contributed by the occurrence of this event is:</p>
+<div class="arithmatex">\[
+\langle I \rangle = - k (p_+ \log p_+ + p_- \log p_-)  .
+\]</div>
+<p>Following the same reasoning developed previously for the activation mechanism, we can approximate the internal energy and entropy variations of the model as:</p>
+<div class="arithmatex">\[
+\langle \Delta U \rangle \approx \langle E \rangle  
+,\qquad  
+\langle \Delta S \rangle \approx \langle I \rangle.  
+\]</div>
+<p>Assuming thermal equilibrium again, both before and after the neuron's response, the virtual displacements of the free entropy with respect to the occurrence probabilities should be approximately zero, that is:</p>
+<div class="arithmatex">\[
+\frac{\delta \Phi}{\delta p_+} \approx 0, \qquad \frac{\delta \Phi}{\delta p_-} \approx 0  .
+\]</div>
+<p>Next, considering a Lagrange multiplier <span class="arithmatex">\(\lambda\)</span>, the free entropy subject to the normalization constraint, after the response, is:</p>
+<div class="arithmatex">\[
+\Phi \approx S - k (p_+ \log p_+ + p_- \log p_-) - \beta (U - p_+ E + p_- E) + \lambda (1 - p_+ - p_-),
+\]</div>
+<p>and using the equilibrium conditions on the probabilities, we obtain expressions for both probabilities:</p>
+<div class="arithmatex">\[ 
+\begin{aligned}  
+\frac{\delta \Phi}{\delta p_+} \approx - k \log p_+ + \beta E - \lambda = 0 \  
+\frac{\delta \Phi}{\delta p_-} \approx - k \log p_- - \beta E - \lambda = 0  
+\end{aligned}  
+\]</div>
+<p>These conditions are satisfied only for probabilities of the form:</p>
+<div class="arithmatex">\[  
+p_+ \approx \exp(-\lambda) \exp\left(\frac{\beta}{k} E\right)
+, \qquad  
+p_- \approx \exp(-\lambda) \exp\left(-\frac{\beta}{k} E\right).
+\]</div>
+<p>We can now use the normalization condition to obtain an expression for the Lagrange multiplier. Summing both probabilities:</p>
+<div class="arithmatex">\[
+1 = \exp(-\lambda) \left(\exp\left(\frac{\beta}{k} E\right) + \exp\left(-\frac{\beta}{k} E\right)\right) = 2 \exp(-\lambda) \cosh\left(\frac{\beta}{k} E\right) ,
+\]</div>
+<p>then substituting, we obtain that the probabilities of a neuron generating excitatory and inhibitory responses are, respectively:</p>
+<div class="arithmatex">\[
+p_+ \approx \frac{\exp(\frac{\beta}{k} E)}{2 \cosh(\frac{\beta}{k} E)}, \qquad  
+p_- \approx \frac{\exp(-\frac{\beta}{k} E)}{2 \cosh(\frac{\beta}{k} E)}  .
+\]</div>
+<p>This equality is imposed in the ideal case. In these expressions, a symmetry between the probabilities can be observed: changing the sign of the energy (from excitatory to inhibitory) swaps the probabilities.</p>
+<figure id="fig:two_level_probabilities_en">
+<p><img alt="Excitatory and inhibitory response probabilities" src="../assets/two_level_probabilities_en.svg" /></p>
+<figcaption><strong><a href="../assets/two_level_probabilities_en.svg">Figure 5:</a></strong> Probabilities of excitatory response <span class="arithmatex">\(p_+\)</span> in blue and inhibitory response <span class="arithmatex">\(p_-\)</span> in orange as a function of the quantity <span class="arithmatex">\(\beta E / k\)</span>.</figcaption>
+</figure>
+<p>As illustrated in figure <a href="../assets/two_level_probabilities_en.svg">5</a>, both probabilities are symmetric under a sign change of the energy. For <span class="arithmatex">\(E &lt; 0\)</span>, the inhibitory response dominates (<span class="arithmatex">\(p_- \approx 1\)</span>), while for <span class="arithmatex">\(E &gt; 0\)</span>, the excitatory response becomes predominant <span class="arithmatex">\(p_+ \approx 1\)</span>. </p>
+<p>We observe that for negative energies, the probability of an inhibitory response is close to <span class="arithmatex">\(1\)</span>, while the probability of an excitatory response is nearly zero. Conversely, for positive energies, excitation dominates and inhibitory responses become less likely.</p>
+<p>The behavior of both curves is complementary, always satisfying the normalization condition. The transition between excitatory and inhibitory regimes occurs around <span class="arithmatex">\(E = 0\)</span>, where both probabilities are equal, maximizing the uncertainty of the response.</p>
+<figure id="fig:entropy_comparison_en">
+<p><img alt="Entropy production with and without inhibitory responses" src="../assets/entropy_comparison_en.svg" /></p>
+<figcaption><strong><a href="../assets/entropy_comparison_en.svg">Figure 6:</a></strong> Entropy production associated with excitatory and inhibitory responses as a function of <span class="arithmatex">\(\beta E / k\)</span> (solid orange curve), compared with the case of exclusively excitatory responses (blue curve).</figcaption>
+</figure>
+<p>Figure <a href="../assets/entropy_comparison_en.svg">6</a> shows that the excitation–inhibition model (orange, solid) shows a sharper peak, indicating that entropy production is more sensitive to changes in energy and temperature in this regime.</p>
+<p>Now let us see how we can model a response based on this regime. If <span class="arithmatex">\(v\)</span> represents an excitatory response and <span class="arithmatex">\(-v\)</span> an inhibitory response of equal magnitude, then the action potential generated by this model is set equal to its expected value:</p>
+<div class="arithmatex">\[ 
+a = \frac{v \exp(z) - v \exp(-z)}{2 \cosh(z)} = v \frac{\sinh(z)}{\cosh(z)} = v \tanh(z),  
+\]</div>
+<p>with <span class="arithmatex">\(z = \beta E / k\)</span> being the previously defined activation potential. In this way, the hyperbolic tangent, a well-known and widely used activation function, also naturally emerges as an alternative for the previously mentioned <span class="arithmatex">\(\text{GLU}\)</span> variants.</p>
+<figure id="fig:tanh_activation_en">
+<p><img alt="Hyperbolic tangent of the activation potential" src="../assets/tanh_activation_en.svg" /></p>
+<figcaption><strong><a href="../assets/tanh_activation_en.svg">Figure 7:</a></strong> Action potential <span class="arithmatex">\(a = \tanh(z)\)</span> as a function of the activation potential <span class="arithmatex">\(z = \beta E/k\)</span> for a constant response magnitude <span class="arithmatex">\(v = 1\)</span>. The action potential varies continuously between <span class="arithmatex">\(-1\)</span> and <span class="arithmatex">\(1\)</span>.</figcaption>
+</figure>
+<p>In figure <a href="../assets/tanh_activation_en.svg">7</a>, the action potential <span class="arithmatex">\(a\)</span> increases continuously from <span class="arithmatex">\(-1\)</span> to <span class="arithmatex">\(1\)</span>. For negative <span class="arithmatex">\(z\)</span>, inhibition dominates and <span class="arithmatex">\(a \approx -1\)</span>; for positive <span class="arithmatex">\(z\)</span>, excitation dominates and <span class="arithmatex">\(a \approx 1\)</span>. Around <span class="arithmatex">\(z=0\)</span>, the expected response is zero and the uncertainty is maximal.</p>
+<p>As with sigmoid activation functions, in an excitation–inhibition model, the determinism level of the response can also be influenced by temperature.</p>
+<figure id="fig:tanh_temperature_sweep_en">
+<p><img alt="Excitation–inhibition response at different temperatures" src="../assets/tanh_temperature_sweep_en.svg" /></p>
+<figcaption><strong><a href="../assets/tanh_temperature_sweep_en.svg">Figure 8:</a></strong> Action potential <span class="arithmatex">\(a\)</span> as a function of energy for different temperature levels in an excitation–inhibition model. Curves corresponding to low temperatures are shown in blue and violet, while high temperatures are shown in yellow and light green.</figcaption>
+</figure>
+<p>In figure <a href="../assets/tanh_temperature_sweep_en.svg">8</a> the action potential <span class="arithmatex">\(a\)</span> is plotted as a function of energy for different temperature levels. Curves associated with low temperatures show sharper transitions, indicating deterministic responses, while high temperatures produce smoother transitions, reflecting a more stochastic behavior.</p>
+<p>This is just one example of how to build activation functions based on the principle of maximum entropy, and it motivates extending the formalism to discover new functions.</p>
+<p>Next, we propose a natural generalization considering a model with arbitrary energy levels, and we will show how this idea can be used to derive the attention mechanism.</p>
+<h2 id="attention">Attention</h2>
+<p>So far, we have defined the energy of a state as a measure of the cost associated with a response, assigning probabilities to binary events. However, in a more general setting, and based on ideas from physics, we can consider a unit with multiple possible responses, each characterized by a distinct energy cost. This set of energy costs constitutes an energy spectrum, allowing for a more flexible modeling of a neuron that can generate different responses according to its internal energy.</p>
+<p>Suppose a model with <span class="arithmatex">\(l\)</span> possible responses, each with energy costs <span class="arithmatex">\(E_1, E_2, \dots, E_l\)</span> and probabilities <span class="arithmatex">\(p_1, \dots, p_l\)</span> satisfying the normalization condition:</p>
+<div class="arithmatex">\[
+\sum_j p_j = 1.
+\]</div>
+<p>Under this description, the expected energy cost and the expected information contribution are:</p>
+<div class="arithmatex">\[  
+\langle E \rangle = \sum_j p_j E_j, \qquad  
+\langle I \rangle = -k \sum_j p_j \log p_j.
+\]</div>
+<p>Assuming thermal equilibrium, the variational derivatives of the free entropy with respect to the probabilities vanish, that is:</p>
+<div class="arithmatex">\[  
+\frac{\delta \Phi}{\delta p_i} \approx 0 \qquad i = 1, \dots, l  .
+\]</div>
+<p>We aim to maximize the free entropy subject to the normalization constraint. To do this, we introduce a Lagrange multiplier <span class="arithmatex">\(\lambda\)</span> so that the quantity to maximize is:</p>
+<div class="arithmatex">\[
+\Phi \approx S - k \sum_j p_j \log p_j - \beta \left(U - \sum_j p_j E_j \right) + \lambda \left(1 - \sum_j p_j \right).
+\]</div>
+<p>Differentiating this expression, we can find the extreme conditions in terms of the probabilities, energies, and the multiplier:</p>
+<div class="arithmatex">\[  
+-k (\log p_i + 1) + \beta E_i - \lambda \approx 0, \qquad i = 1, \dots, l,
+\]</div>
+<p>Solving for the term containing the probability, we see that it depends on the energy and the proposed multiplier <span class="arithmatex">\(\lambda\)</span> as a logarithm:</p>
+<div class="arithmatex">\[
+\log p_i \approx \frac{\beta}{k} E_i - \left(\frac{\lambda}{k} + 1\right)  .
+\]</div>
+<p>Taking the inverse of the logarithm on both sides and using the normalization condition, we obtain:</p>
+<div class="arithmatex">\[  
+\sum_j p_j = \frac{1}{\exp(\frac{\lambda}{k} + 1)} \sum_j \exp\left(\frac{\beta}{k} E_j\right) = 1,
+\]</div>
+<p>from this equality, we define the partition function of the model as:</p>
+<div class="arithmatex">\[  
+Z \equiv \exp\left(\frac{\lambda}{k} + 1\right) = \sum_j \exp\left(\frac{\beta}{k} E_j\right),
+\]</div>
+<p>then, the probability that the model incurs an energy expenditure <span class="arithmatex">\(E_i\)</span> is given by the distribution:</p>
+<div class="arithmatex">\[  
+p_i = \frac{1}{Z} \exp\left(\frac{\beta}{k} E_i\right) = \frac{\exp(\frac{\beta}{k} E_i)}{\sum_j \exp(\frac{\beta}{k} E_j)}  .
+\]</div>
+<p>This expression formally resembles the Boltzmann distribution but differs in the sign of the exponents and its meaning, since we are not calculating the probability of the neuron reaching an energy level but rather the probability of incurring an energy expenditure.</p>
+<p>In this way, a neuron that integrates stronger signals can generate more aggressive responses. Thus, states with higher energy expenditure are statistically favored, as they reduce the neuron’s internal energy more, naturally capturing the relationship between the magnitude of integration and a neuron’s propensity to activate.</p>
+<p>Now consider a potential vector <span class="arithmatex">\(\mathbf{z} \in \mathbb{R}^l\)</span> whose components are the activation potentials:</p>
+<div class="arithmatex">\[
+z_i = \frac{\beta}{k} E_i \qquad i = 1, 2, \dots, l  ,
+\]</div>
+<p>we can define a mass function for each coordinate of the potential, describing the probability distribution governing the model’s responses as:</p>
+<div class="arithmatex">\[
+\rho_i(\mathbf{z}) = \frac{\exp(z_i)}{\sum_j \exp(z_j)} = \text{Softmax}(\mathbf{z})_i.
+\]</div>
+<p>Although this result might suggest that a unit is capable of performing a classification task, since the function is the same as that used in classifiers, this is not the case, as a neuron can generate only a single signal. If <span class="arithmatex">\(v^1, v^2, \dots, v^l\)</span> are the possible responses, the action potential corresponds to the expected value:</p>
+<div class="arithmatex">\[
+a = \sum_j \rho_j(\mathbf{z}) v^j,
+\]</div>
+<p>this result instead partially describes the attention mechanism used in sequence transformers, since the obtained expression is identical to self-attention if the activation potential is considered as an interaction between two signals from the same sequence. Assuming that the potential coordinates are due to an interaction of the form:</p>
+<div class="arithmatex">\[  
+z_i = \gamma \mathbf{q} \cdot \mathbf{k}_i \qquad i = 1, \dots, l,
+\]</div>
+<p>with <span class="arithmatex">\(\gamma \in \mathbb{R}\)</span> a scalar, <span class="arithmatex">\(\mathbf{q}\)</span> representing a query, and <span class="arithmatex">\(\mathbf{k}_i\)</span> representing one of the possible keys. Then the action potential takes the form:</p>
+<div class="arithmatex">\[
+a = \sum_j \text{Softmax}(\gamma \mathbf{q} \cdot \mathbf{k}_j) \cdot v^j,  
+\]</div>
+<p>which coincides with the self-attention mechanism expression in a one-dimensional model if the sum is identified as the inner product between the distribution and the corresponding responses.</p>
+<p>The idea of query, key, and value was formally introduced in the context of sequence transformer models in the work <em>“Attention Is All You Need”</em>, which introduced the self-attention mechanism (<a href="../References/#vaswani2017attention">Vaswani et al., 2017</a>). A direct physical approach to these quantities is left as future work.</p>
+<p>In any case, it is meaningless to study such models with an individual neuron, so it is necessary to introduce the concept of an ensemble, allowing the modeling not only of individual neuron responses but also the coordinated responses that emerge in layers of neurons.</p>
+<h1 id="ensembles">Ensembles</h1>
+<p>The success of artificial neural networks stems from the ability of neurons to work together and generate coordinated responses. This coordination allows for specialization and division of labor, a neural network can decompose a complex task into multiple simpler tasks, which can be handled by specialized units.</p>
+<p>From a thermodynamic perspective, a set of interacting neurons can be viewed as a thermodynamic ensemble whose components exchange energy and information and produce entropy. Within this framework, coordination can be interpreted as a consequence of the extensivity of certain thermodynamic quantities associated with neurons, such as internal energy and entropy.</p>
+<h2 id="canonical-ensemble">Canonical Ensemble</h2>
+<p>Consider now an ensemble of <span class="arithmatex">\(n\)</span> neurons of the same dimension <span class="arithmatex">\(d\)</span>, which we will refer to as a layer. The extensive property of internal energy allows us to model the neuron ensemble with a single internal energy <span class="arithmatex">\(U\)</span>, so that a configuration can be written in terms of the coordinates:</p>
+<div class="arithmatex">\[
+(U, \mathbf{w}_1, \ldots, \mathbf{w}_n) \in \mathbb{R} \times \mathbb{R}^{d} \times \cdots \times \mathbb{R}^d  ,
+\]</div>
+<p>where <span class="arithmatex">\(\mathbf{w}_i \in \mathbb{R}^d\)</span> represents the synaptic weights of the <span class="arithmatex">\(i\)</span>-th neuron. It is natural to group these vectors into a single matrix <span class="arithmatex">\(\mathbf{W} \in \mathbb{R}^{n \times d}\)</span>, so that the layer’s configuration can be compactly written as:</p>
+<div class="arithmatex">\[
+(U, \mathbf{W}) \in \mathbb{R} \times \mathbb{R}^{n \times d}.
+\]</div>
+<p>The concepts of equilibrium and entropy can be defined analogously to the case of a single neuron.</p>
+<p>The fundamental difference between a single neuron and a layer of neurons lies in the number of responses these models can generate. While a single neuron produces only one response, a layer of <span class="arithmatex">\(n\)</span> neurons can produce up to <span class="arithmatex">\(n\)</span> different responses.</p>
+<p>The simplest case occurs when responses are modeled as independent of each other, so that the activation dynamics of each neuron are identical to those if modeled individually. This assumption justifies the use of activation functions applied component-wise in layers of a deep network.</p>
+<p>On the other hand, a layer of neurons can generate a joint response, whose meaning exceeds that of the individual responses of its components and may exhibit collective response modes emerging from interactions and competition among the units.</p>
+<h3 id="classifiers">Classifiers</h3>
+<p>If we consider that the spectrum of possible responses produced by layer of <span class="arithmatex">\(n\)</span> neurons is associated with <span class="arithmatex">\(n\)</span> energies <span class="arithmatex">\(E_1, E_2, \ldots, E_n\)</span> costs, and under the hypothesis of thermal equilibrium, following the maximum entropy principle developed in previous sections, the probability <span class="arithmatex">\(p_i \ge 0\)</span> of the layer incurring an energy expenditure <span class="arithmatex">\(E_i\)</span> is, according to the previous section:</p>
+<div class="arithmatex">\[
+p_i \approx \frac{1}{Z} \exp\left(\frac{\beta}{k} E_i\right)  
+= \frac{\exp\left(\frac{\beta}{k} E_i\right)}{\sum_j \exp\left(\frac{\beta}{k} E_j\right)}.  
+\]</div>
+<p>This expression defines a statistical competition among the different collective states: those associated with higher energy potentials are more likely to be realized, while the others are more likely to be suppressed.</p>
+<p>Given the potential vector <span class="arithmatex">\(\mathbf{z} \in \mathbb{R}^n\)</span>, the response generated by the layer is characterized by the distribution:</p>
+<div class="arithmatex">\[
+\rho(\mathbf{z}) = \text{Softmax}(\mathbf{z}),  
+\]</div>
+<p>which assigns to each component a probability quantifying its relative contribution to the collective state.</p>
+<p>This shows that, unlike a single neuron, a layer of <span class="arithmatex">\(n\)</span> neurons can perform a classification task, as it can represent an <span class="arithmatex">\(n\)</span>-ary categorical distribution, where each component of the response corresponds to the estimated probability of membership.</p>
+<h3 id="transformers">Transformers</h3>
+<p>Another artifact that can naturally be described by layers with joint responses is the attention mechanism used in sequence transformer models.</p>
+<p>A sequence transformer model is a type of deep neural network designed to process sequential data, where each element of the sequence can interact with all others through an attention mechanism (<a href="../References/#vaswani2017attention">Vaswani et al., 2017</a>).</p>
+<p>We are interested in interpreting a transformer as an ensemble of neurons organized in layers, where each layer can generate joint responses depending on interactions among its units. This allows us to model the dynamics of each layer within a thermodynamic framework.</p>
+<p>Suppose a layer of <span class="arithmatex">\(n\)</span> neurons, each with an energy spectrum of <span class="arithmatex">\(l\)</span> levels. Under this description, each neuron can generate <span class="arithmatex">\(l\)</span> possible responses, associated, for example, with different positions in an input sequence.</p>
+<p>We assign to each neuron a distributed response <span class="arithmatex">\(\mathbf{v}_i \in \mathbb{R}^l\)</span>, whose components represent the possible responses of the <span class="arithmatex">\(i\)</span>-th unit. It is convenient to introduce matrix notation for sequences, so that the sequence of responses can be represented as a matrix <span class="arithmatex">\(\mathbf{V} \in \mathbb{R}^{l \times n}\)</span>, where each column corresponds to the distributed response of a neuron.</p>
+<p>Similarly, we denote by <span class="arithmatex">\(\mathbf{Z} \in \mathbb{R}^{l \times l}\)</span> the matrix of activation potentials, whose elements quantify interactions between queries and keys. These potentials are imposed via the product:</p>
+<div class="arithmatex">\[
+\mathbf{Z} = \gamma \mathbf{Q} \cdot \mathbf{K},  
+\]</div>
+<p>where <span class="arithmatex">\(\gamma \in \mathbb{R}\)</span> is a scaling factor, and <span class="arithmatex">\(\mathbf{Q}, \mathbf{K}\)</span> represent the query and key sequences, respectively, as mentioned earlier. The entries of the activation potential matrix are thus:</p>
+<div class="arithmatex">\[
+z^i{}_j = \gamma \mathbf{q}^i \cdot \mathbf{k}_j \qquad i,j = 1,\dots,l,  
+\]</div>
+<p>where <span class="arithmatex">\(\mathbf{q}^i\)</span> is the <span class="arithmatex">\(i\)</span>-th row of the query matrix <span class="arithmatex">\(\mathbf{Q}\)</span>, <span class="arithmatex">\(\mathbf{k}_j\)</span> the <span class="arithmatex">\(j\)</span>-th column of the key matrix <span class="arithmatex">\(\mathbf{K}\)</span>, and <span class="arithmatex">\(\cdot\)</span> denotes an inner product in <span class="arithmatex">\(\mathbb{R}^l\)</span>. Finally, the sequence of joint action potentials generated by the layer is:</p>
+<div class="arithmatex">\[
+\mathbf{A} = \text{Softmax}(\gamma \mathbf{Q} \cdot \mathbf{K}) \mathbf{V}.  
+\]</div>
+<p>This corresponds to the expression used in attention mechanism. The precise nature of the interactions generating the activation potential matrix <span class="arithmatex">\(\mathbf{Z}\)</span> is beyond the scope of this work. Recent techniques, such as Rotary Positional Embeddings <span class="arithmatex">\(\text{RoPE}\)</span> (<a href="../References/#su2021roformer">Su et al., 2021</a>), incorporate positional information through complex rotations in the query and key space, suggesting that these signals could be conceptualized as waves in a complex space. Verifying this hypothesis is left as future work.</p>
+<p>While the canonical ensemble adequately explains the attention mechanism when the set of interactions is fixed, it does not address how these interactions may vary dynamically according to the length of the transformed sequence. In this work, we do not analyze this aspect in detail, but we propose a new type of ensemble that extends the canonical model and allows the description of systems with a variable number of active units, thereby capturing the dynamic nature of certain attention models.</p>
+<h2 id="grand-canonical-ensemble">Grand Canonical Ensemble</h2>
+<p>Suppose we have a layer with internal energy <span class="arithmatex">\(U\)</span>, and we introduce a new extensive quantity <span class="arithmatex">\(N\)</span>, which we call the occupation number, representing the number of models actively participating in inference.</p>
+<p>If the layer is in equilibrium, we can assign it a differentiable entropy function according to the postulates. With this, we introduce the intensive parameter conjugate to the occupation number, defined as:</p>
+<div class="arithmatex">\[
+\alpha \equiv \frac{\partial S}{\partial N}.  
+\]</div>
+<p>This parameter is related to the chemical potential in thermodynamics via the quotient:</p>
+<div class="arithmatex">\[  
+\mu = -\frac{\alpha}{\beta},  
+\]</div>
+<p>where <span class="arithmatex">\(\beta\)</span> is the inverse temperature. Analogous to the case of an individual model, it is natural to consider the thermodynamic potential obtained via the Legendre transform of the entropy with respect to <span class="arithmatex">\(U\)</span> and <span class="arithmatex">\(N\)</span>:</p>
+<div class="arithmatex">\[
+\Phi(\alpha, \beta, \mathbf{W}) = S(U, \mathbf{W}, N) - \beta U + \alpha N.  
+\]</div>
+<p>This potential provides an appropriate description of the system when internal energy can be exchanged with the environment and the number of actively participating models during inference can vary. The equilibrium of the ensemble is again characterized by the extremum condition:</p>
+<div class="arithmatex">\[
+\delta \Phi = 0, \qquad \delta^2 \Phi &lt; 0,  
+\]</div>
+<p>this time considering virtual displacements in the occupation number as well. This potential generalizes the previously derived one, as it reduces to the same equilibrium conditions for a fixed occupation number.</p>
+<p>If the energy increases by <span class="arithmatex">\(\delta U\)</span> and the occupation number decreases by <span class="arithmatex">\(\delta N\)</span>, the entropy undergoes a displacement:</p>
+<div class="arithmatex">\[  
+S(U+\delta U, \mathbf{W}, N- \delta N) = S(U, \mathbf{W},N) +\beta \delta U - \alpha \delta N.  
+\]</div>
+<p>For this configuration, the free entropy is:</p>
+<div class="arithmatex">\[
+\Phi(\alpha, \beta, \mathbf{W}) = S(U+\delta U, \mathbf{W}, N- \delta N) + \beta(U + \delta U) - \alpha (N-\delta N),  
+\]</div>
+<p>substituting and expanding the terms, we see that this potential is conserved for small displacements of internal energy and occupation number.</p>
+<p>In this way, the introduction of the occupation number and its conjugate parameter allows us to characterize the equilibrium of a layer when certain units are more active than others, without compromising the global stability of the ensemble.</p>
+<p>This approach not only generalizes the case of a layer with a fixed number of units but also opens the possibility of modeling selective activation dynamics: some units may contribute more to the collective state while others are temporarily inactive. This idea naturally connects to phenomena observed in neuroscience, such as synaptic suppression.</p>
+<h3 id="suppression">Suppression</h3>
+<p>In neuroscience, synaptic elimination has been studied for decades as a central component of nervous system development, associated with circuit refinement. The loss of connections is not interpreted as a failure, but rather as a necessary condition for robust functional patterns to emerge (<a href="../References/#huttenlocher1979synaptic">Huttenlocher, 1979</a>).</p>
+<p>An example of this mechanism is synaptic pruning, described as a process that refines circuits by selecting the most functional synapses and eliminating the least used ones. Studies such as those by Huttenlocher showed that, in the human brain, synaptic density initially exceeds system requirements and then decreases, ensuring that only the most relevant connections persist.</p>
+<p>This biological principle inspired techniques in artificial neural networks, such as Optimal Brain Damage (<a href="../References/#lecun1989optimal">LeCun et al., 1989</a>) and later Optimal Brain Surgeon (<a href="../References/#hassibi1993second">Hassibi &amp; Stork, 1993</a>), in which less important weights are eliminated to reduce network complexity without compromising performance. Today, synaptic pruning is a standard method for optimizing and simplifying deep neural networks.</p>
+<p>Another elimination mechanism is synaptic suppression, which differs from pruning in that it corresponds to the dynamic inactivation of certain synapses without necessarily removing them permanently. This process prioritizes more relevant signals and suppresses less necessary transmission.</p>
+<p>We now propose a structural synaptic suppression mechanism based on the grand canonical ensemble formalism, which not only aims to improve model training but also remains effective during inference.</p>
+<p>Consider an individual neuron immersed in a thermal bath and subject to a chemical potential. Suppose the postsynaptic connection is suppressed with probability <span class="arithmatex">\(q = 1-p\)</span>, independent of the neuron’s activation probability. The information contributed by the suppression is:</p>
+<div class="arithmatex">\[  
+\langle I \rangle = -k \big( p \log p + (1-p) \log(1-p) \big),  
+\]</div>
+<p>analogous to the entropy of a binary activation, reflecting the information content of the decision to suppress or maintain the connection.</p>
+<p>Consistently with our thermodynamic framework, the expected energy cost after generating an action potential, accounting for suppression, is:</p>
+<div class="arithmatex">\[  
+\langle E \rangle = p E.  
+\]</div>
+<p>For an ensemble composed of a single model, the occupation number is simply <span class="arithmatex">\(1\)</span>. Then, suppression reduces the occupation number by the expected amount:</p>
+<div class="arithmatex">\[ 
+\langle n \rangle = 1-p.  
+\]</div>
+<p>Incorporating these quantities into the ensemble’s free entropy, accounting both for the entropy contribution from the suppression decision and the changes in internal energy and occupation number, we obtain:</p>
+<div class="arithmatex">\[  
+\Phi \approx S - k \big[ p \log p + (1-p) \log(1-p) \big] - \beta (U-p E) + \alpha p.  
+\]</div>
+<p>Using the equilibrium condition <span class="arithmatex">\(\delta \Phi \approx 0\)</span>, which maximizes free entropy, we obtain the approximate expression:</p>
+<div class="arithmatex">\[ 
+\frac{\delta \Phi}{\delta p} \approx -k \log \left(\frac{p}{1-p}\right) + \beta E + \alpha \approx 0.  
+\]</div>
+<p>This holds only when the probability that the unit is not suppressed takes the form:</p>
+<div class="arithmatex">\[
+p \approx \frac{1}{1+\exp(-\frac{\beta}{k}E-\frac{\alpha}{k})} = \frac{1}{1+ \exp(-\frac{\beta}{k}(E - \mu))}.  
+\]</div>
+<p>This shows that the chemical potential <span class="arithmatex">\(\mu\)</span> acts as a threshold, suppressing neuronal activation depending on its potential.</p>
+<figure id="fig:synaptic_suppression_threshold_en">
+<p><img alt="Suppression probability versus energy with the chemical potential marked" src="../assets/synaptic_suppression_threshold_en.svg" /></p>
+<figcaption><strong><a href="../assets/synaptic_suppression_threshold_en.svg">Figure 9:</a></strong> Probability of suppression as a function of energy <span class="arithmatex">\(E\)</span> and chemical potential <span class="arithmatex">\(\mu\)</span> (dashed vertical line).</figcaption>
+</figure>
+<p>Figure <a href="../assets/synaptic_suppression_threshold_en.svg">9</a> shows that for <span class="arithmatex">\(E&lt;\mu\)</span> the suppression probability approaches <span class="arithmatex">\(1\)</span>, whereas for <span class="arithmatex">\(E&gt;\mu\)</span> it decreases quickly, reflecting suppression of less active connections and prioritization of energetically relevant signals.</p>
+<p>If <span class="arithmatex">\(z\)</span> is the activation potential and <span class="arithmatex">\(\theta = k \alpha\)</span> is a reparameterization of the chemical parameter, the probability of a neuron’s postsynaptic connection not being suppressed can be represented by the sigmoidal function:</p>
+<div class="arithmatex">\[
+\sigma(z-\theta) = \frac{1}{1+ \exp(-z + \theta)}.  
+\]</div>
+<p>Changes in the chemical parameter modulate the contribution of each neuron to the ensemble’s collective activity:</p>
+<ul>
+<li>
+<p>If <span class="arithmatex">\(z \gg \theta\)</span>, the connection is very unlikely to be suppressed (<span class="arithmatex">\(\sigma(z-\theta) \approx 1\)</span>).</p>
+</li>
+<li>
+<p>If <span class="arithmatex">\(z \ll \theta\)</span>, suppression is almost certain (<span class="arithmatex">\(\sigma(z-\theta) \approx 0\)</span>).</p>
+</li>
+</ul>
+<p>Thus, the chemical potential regulates the neuron’s effective activation. Increasing <span class="arithmatex">\(\theta\)</span> shifts the sigmoid to the right, increasing suppression probability for the same potential, while decreasing <span class="arithmatex">\(\theta\)</span> has the opposite effect.</p>
+<figure id="fig:synaptic_suppression_property_en">
+<p><img alt="Postsynaptic connection survival at different chemical parameter values" src="../assets/synaptic_suppression_property_en.svg" /></p>
+<figcaption><strong><a href="../assets/synaptic_suppression_property_en.svg">Figure 10:</a></strong> Probability of postsynaptic connection survival <span class="arithmatex">\(\sigma(z-\theta)\)</span> as a function of activation potential <span class="arithmatex">\(z\)</span> for different values of chemical parameter <span class="arithmatex">\(\theta\)</span> shown in different colors.</figcaption>
+</figure>
+<p>Figure <a href="../assets/synaptic_suppression_property_en.svg">10</a> shows that increasing <span class="arithmatex">\(\theta\)</span> shifts the sigmoid rightward, increasing suppression probability for a given <span class="arithmatex">\(z\)</span>, while decreasing <span class="arithmatex">\(\theta\)</span> shifts it leftward.</p>
+<p>Thus, we have introduced a synaptic suppression mechanism derived from the grand canonical ensemble formalism, showing how the chemical potential can act as a threshold that regulates neuron contribution both at the individual activation level and in collective mechanisms such as attention.</p>
+<p>While this framework provides a consistent thermodynamic interpretation, it remains to be evaluated empirically. In particular, the effects of excitation-inhibition and synaptic suppression on model behavior during training and inference need to be tested.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>In this work, we established a thermodynamic and statistical framework to describe artificial neurons, in which signal integration and response generation are interpreted as processes consistent with the laws of thermodynamics.</p>
+<p>We showed that, by considering the neuron in equilibrium with a thermal bath and neuronal activation as an irreversible process accompanied by entropy production, it is possible to naturally derive the probability of activation as a function of its internal energy and the thermal parameter of the environment.</p>
+<p>This approach explains widely used activation functions in neural networks, such as <span class="arithmatex">\(\text{ReLU}\)</span>, <span class="arithmatex">\(\text{SiLU}\)</span>, and variants of <span class="arithmatex">\(\text{Swish}\)</span>, showing how temperature regulates the stochastic or deterministic character of the response. Extending the model to excitation–inhibition scenarios revealed how neurons can generate complementary responses and allowed the <span class="arithmatex">\(\tanh\)</span> function to emerge as a natural activation function. </p>
+<p>Furthermore, by considering a spectrum of possible responses, the attention mechanism in neural networks was described, where the probability of generating each response depends on the corresponding activation potential.</p>
+<p>Within this framework, the neuron can be interpreted as the simplest hermotic canonical machine, that is, a computational unit whose response follows the statistical structure of a canonical ensemble.</p>
+<p>The individual description of the neuron was then extended to ensembles of neurons, interpreting layers of neural networks as thermodynamic systems whose components exchange information and produce entropy. Coordination among units enables the generation of joint responses that exceed the sum of individual responses, explaining the ability of layers to represent categorical distributions through <span class="arithmatex">\(\text{Softmax}\)</span> and to perform classification and attention tasks.</p>
+<p>The generalization to the grand canonical ensemble introduced the occupation number and its conjugate parameter associated with the thermodynamic chemical potential. As a proof of concept, this formalism was shown to model phenomena of selective activation and synaptic suppression, using a chemical parameter as a threshold regulating the contribution of each neuron to the collective state of a layer.</p>
+<p>This approach suggests new principles for the design of deep neural networks, connecting theory with functional mechanisms observed in neuroscience and providing tools to model complex dynamics of selective activation and cooperation between units.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
