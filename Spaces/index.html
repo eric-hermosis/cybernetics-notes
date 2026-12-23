@@ -1,0 +1,937 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Spaces - Cybernetics Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#the-geometry-of-latent-space" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Cybernetics Notes" class="md-header__button md-logo" aria-label="Cybernetics Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Cybernetics Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Spaces
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Cybernetics Notes" class="md-nav__button md-logo" aria-label="Cybernetics Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Cybernetics Notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../References/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-geometry-of-latent-space" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Geometry of Latent Space
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#states-and-observations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        States and observations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#distance-and-neighborhoods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Distance and neighborhoods
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classes-and-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes and classification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Classes and classification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#local-stability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local stability
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#features-and-representations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Features and representations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Features and representations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#when-do-features-determine-a-class" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When do features determine a class?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#local-coordinates-and-the-manifold-hypothesis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local coordinates and the manifold hypothesis
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Local coordinates and the manifold hypothesis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#intrinsic-and-ambient-dimension" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Intrinsic and ambient dimension
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tangent-space" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tangent space
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tangent space">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#coordinate-expression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Coordinate expression
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cotangent-space" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cotangent space
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cotangent space">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#which-changes-can-a-representation-detect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which changes can a representation detect?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#probability-space" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Probability space
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Probability space">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#stability-with-probability-one" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stability with probability one
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#observations-near-a-manifold" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Observations near a manifold
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Spaces</h1>
+
+<h3 id="the-geometry-of-latent-space">The Geometry of Latent Space</h3>
+<p>Consider two photographs of the same cat taken from different angles. The intensity of almost every pixel may change between exposures, yet both photographs depict the same animal. Conversely, a small change in a photograph may obscure the very feature we need to distinguish one animal from another. Which variations of an observation matter depends on what we wish to infer.</p>
+<p>One proposed explanation for the success of deep learning is that high-dimensional observations often concentrate near a smooth space of much lower dimension. This idea is known as the <strong>manifold hypothesis</strong>. To give it a precise meaning, we shall distinguish the state of an experiment, the observation we make of that state, and the information we wish to recover from the observation.</p>
+<h2 id="states-and-observations">States and observations</h2>
+<p>Let <span class="arithmatex">\(\Omega\)</span> be the set of possible states of an experiment. We shall call <span class="arithmatex">\(\Omega\)</span> the <strong>latent space</strong> and denote a state by <span class="arithmatex">\(\omega\)</span>. In our photographic experiment, a state specifies the animal, its posture, the position of the camera, the illumination, and whatever other conditions we choose to include in the model.</p>
+<p>An <strong>observation</strong> is a map</p>
+<div class="arithmatex">\[
+X:\Omega\longrightarrow\mathcal X\subseteq\mathbb R^D.
+\]</div>
+<p>For a digital photograph, <span class="arithmatex">\(D\)</span> is the number of recorded intensity values. If we repeat the experiment <span class="arithmatex">\(N\)</span> times, we obtain a dataset</p>
+<div class="arithmatex">\[
+\mathcal D=(\mathbf x_1,\ldots,\mathbf x_N),
+\qquad
+\mathbf x_i=X(\omega_i).
+\]</div>
+<p>The distinction between <span class="arithmatex">\(\omega\)</span> and <span class="arithmatex">\(\mathbf x\)</span> has an immediate consequence. Two states may produce the same observation. If the camera shows only the head of an animal, the position of its tail may be impossible to recover from the image. Any inference based on the image alone must give the same answer for all states that produce it.</p>
+<h2 id="distance-and-neighborhoods">Distance and neighborhoods</h2>
+<p>Suppose that we can compare states by means of a distance function</p>
+<div class="arithmatex">\[
+d:\Omega\times\Omega\longrightarrow[0,\infty).
+\]</div>
+<p>For all <span class="arithmatex">\(\omega,\omega',\omega''\in\Omega\)</span>, we require</p>
+<div class="arithmatex">\[
+\begin{aligned}
+d(\omega,\omega')&amp;=0 \quad\Longleftrightarrow\quad \omega=\omega',\\
+d(\omega,\omega')&amp;=d(\omega',\omega),\\
+d(\omega,\omega'')&amp;\leq d(\omega,\omega')+d(\omega',\omega'').
+\end{aligned}
+\]</div>
+<p>These conditions make <span class="arithmatex">\((\Omega,d)\)</span> a <strong>metric space</strong>. A choice of metric expresses a judgment about which differences matter. In a comparison based on anatomy, we might expect a domestic cat to be closer to a tiger than to a cow. A comparison based on body mass alone could give a different ordering.</p>
+<p>The open ball of radius <span class="arithmatex">\(r&gt;0\)</span> centered at <span class="arithmatex">\(\omega\)</span> is</p>
+<div class="arithmatex">\[
+B_r(\omega)=
+\{\omega'\in\Omega\mid d(\omega,\omega')&lt;r\}.
+\]</div>
+<p>A subset <span class="arithmatex">\(U\subseteq\Omega\)</span> is <strong>open</strong> if each of its points lies at the center of an open ball contained in <span class="arithmatex">\(U\)</span>. The collection of all such sets is the topology induced by <span class="arithmatex">\(d\)</span>,</p>
+<div class="arithmatex">\[
+\mathcal T_d=
+\left\{
+U\subseteq\Omega\ \middle|\
+\forall\,\omega\in U,\ \exists\,r&gt;0
+\text{ such that } B_r(\omega)\subseteq U
+\right\}.
+\]</div>
+<p>Every open set is a union of open balls and may consist of several disconnected regions. Once we know <span class="arithmatex">\(\mathcal T_d\)</span>, we can discuss continuity and local properties without referring to the numerical value of the distance. We do lose some information in passing to the topology. Two metrics can induce the same open sets and disagree about which of two states is closer to a third.</p>
+<h2 id="classes-and-classification">Classes and classification</h2>
+<p>A classification task assigns a label to each state. Let <span class="arithmatex">\(\mathcal Y\)</span> be a finite set of labels and let</p>
+<div class="arithmatex">\[
+Y:\Omega\longrightarrow\mathcal Y
+\]</div>
+<p>denote the quantity we wish to infer. For each label <span class="arithmatex">\(\alpha\)</span>, define its <strong>class</strong> by</p>
+<div class="arithmatex">\[
+\mathcal C_\alpha
+=Y^{-1}(\{\alpha\})
+=\{\omega\in\Omega\mid Y(\omega)=\alpha\}.
+\]</div>
+<p>The nonempty classes form a partition of <span class="arithmatex">\(\Omega\)</span>. The same experiment admits many such partitions. We might classify animals by species, by family, or by whether their mass exceeds a prescribed value.</p>
+<p>A classification by species determines a classification by family. More generally, we say that <span class="arithmatex">\(Y_2\)</span> <strong>refines</strong> <span class="arithmatex">\(Y_1\)</span> if there exists a map <span class="arithmatex">\(\pi\)</span> between their label sets such that</p>
+<div class="arithmatex">\[
+Y_1=\pi\circ Y_2.
+\]</div>
+<p>Each class of the finer partition then lies inside a class of the coarser partition.</p>
+<h3 id="local-stability">Local stability</h3>
+<p>A small change in the position of the camera should leave the species of the animal unchanged. If the label remains unchanged under <em>every</em> sufficiently small perturbation of a state <span class="arithmatex">\(\omega\)</span>, we say that the classification is <strong>locally stable</strong> at <span class="arithmatex">\(\omega\)</span>. Equivalently,</p>
+<div class="arithmatex">\[
+\exists\,r&gt;0\quad
+B_r(\omega)\subseteq\mathcal C_{Y(\omega)}.
+\]</div>
+<p>Thus the interior of a class consists precisely of its locally stable states. Requiring stability at every point would force every class to be open. Its complement, being a union of the other classes, would also be open. On a connected space this would allow only one nonempty class.</p>
+<p>A simple experiment illustrates the role of the boundary. Let <span class="arithmatex">\(m&gt;0\)</span> be the mass of an animal and let <span class="arithmatex">\(\mathbf u\in S^1\)</span> describe the direction from which we observe it. We consider the idealized state space</p>
+<div class="arithmatex">\[
+\Omega=(0,\infty)\times S^1,
+\qquad
+S^1=\{\mathbf u\in\mathbb R^2\mid \|\mathbf u\|=1\},
+\]</div>
+<p>with its usual product topology. We wish to determine whether the mass reaches a threshold <span class="arithmatex">\(m_0&gt;0\)</span>. Our classification is</p>
+<div class="arithmatex">\[
+Y(m,\mathbf u)=
+\begin{cases}
+0 &amp; \text{if } m&lt;m_0,\\
+1 &amp; \text{if } m\geq m_0.
+\end{cases}
+\]</div>
+<p>At <span class="arithmatex">\(m=m_0\)</span>, a change in viewing direction leaves the label unchanged, while an arbitrarily small decrease in mass changes it. The boundary <span class="arithmatex">\(\{m_0\}\times S^1\)</span> belongs to the second class. Neither class contains a neighborhood of any boundary point.</p>
+<h2 id="features-and-representations">Features and representations</h2>
+<p>We describe a state quantitatively by assigning numbers to its observable properties. A <strong>feature</strong> is a real-valued function <span class="arithmatex">\(f:U\to\mathbb R\)</span> defined on some region <span class="arithmatex">\(U\subseteq\Omega\)</span>. A finite collection of features defines a <strong>representation</strong></p>
+<div class="arithmatex">\[
+\psi:U\longrightarrow\mathbb R^n,
+\qquad
+\psi(\omega)=\bigl(f^1(\omega),\ldots,f^n(\omega)\bigr).
+\]</div>
+<p>We call <span class="arithmatex">\(\psi(U)\)</span> the feature space of this representation. Mass, body length, and head width are possible features of an animal. Whether they determine its species is a question about the experiment and the population under study.</p>
+<h3 id="when-do-features-determine-a-class">When do features determine a class?</h3>
+<p>A representation <span class="arithmatex">\(\psi\)</span> is <strong>sufficient for the task</strong> <span class="arithmatex">\(Y\)</span> on <span class="arithmatex">\(U\)</span> if there exists a function <span class="arithmatex">\(h:\psi(U)\to\mathcal Y\)</span> such that</p>
+<div class="arithmatex">\[
+Y(\omega)=h(\psi(\omega))
+\qquad\text{for every }\omega\in U.
+\]</div>
+<p>Here we mean exact recovery of a deterministic label. This condition has a useful equivalent formulation.</p>
+<p><strong>Proposition.</strong> A representation is sufficient for <span class="arithmatex">\(Y\)</span> on <span class="arithmatex">\(U\)</span> if and only if, for every pair <span class="arithmatex">\(\omega,\omega'\in U\)</span>,</p>
+<div class="arithmatex">\[
+\psi(\omega)=\psi(\omega')
+\quad\Longrightarrow\quad
+Y(\omega)=Y(\omega').
+\]</div>
+<p><strong>Proof.</strong> If <span class="arithmatex">\(Y=h\circ\psi\)</span> on <span class="arithmatex">\(U\)</span>, applying <span class="arithmatex">\(h\)</span> to equal feature values gives equal labels. Conversely, for each <span class="arithmatex">\(\mathbf z\in\psi(U)\)</span>, choose any state <span class="arithmatex">\(\omega\)</span> such that <span class="arithmatex">\(\psi(\omega)=\mathbf z\)</span> and set <span class="arithmatex">\(h(\mathbf z)=Y(\omega)\)</span>. The implication guarantees that the choice of state has no effect on the answer. <span class="arithmatex">\(\square\)</span></p>
+<p>In the threshold experiment, the single feature <span class="arithmatex">\(\psi(m,\mathbf u)=m\)</span> suffices to determine the label. It tells us nothing about the viewing direction.</p>
+<p>There is a further restriction when the machine has access only to <span class="arithmatex">\(X(\omega)\)</span>. Every representation it computes has the form <span class="arithmatex">\(\psi=F\circ X\)</span>. If two states with different labels produce the same observation, the proposition rules out exact classification by <em>any</em> such representation. Even a feature as useful as mass may be inaccessible to a machine given only a photograph.</p>
+<h2 id="local-coordinates-and-the-manifold-hypothesis">Local coordinates and the manifold hypothesis</h2>
+<p>We now ask how many features we need to describe a state completely, at least within a neighborhood. In the threshold experiment, mass and a viewing angle appear to be enough. Yet a single continuous choice of angle fails somewhere on the circle. As the camera crosses the direction we have chosen as the origin, its angle jumps from nearly <span class="arithmatex">\(2\pi\)</span> to zero.</p>
+<p>We can avoid this discontinuity by using several local descriptions. On the circle with the direction <span class="arithmatex">\((1,0)\)</span> removed, choose an angle in <span class="arithmatex">\((0,2\pi)\)</span>. On the circle with <span class="arithmatex">\((-1,0)\)</span> removed, choose an angle in <span class="arithmatex">\((-\pi,\pi)\)</span>. Together, the two descriptions cover every possible direction. Where both apply, their angles either agree or differ by <span class="arithmatex">\(2\pi\)</span>.</p>
+<p>This example motivates two assumptions about the features available to describe a state. We assume throughout that <span class="arithmatex">\((\Omega,d)\)</span> is separable, so its topology has a countable base. As a metric space, it is also Hausdorff.</p>
+<p><strong>Local coordinates.</strong> There exists a fixed integer <span class="arithmatex">\(k\)</span> such that every state belongs to an open set <span class="arithmatex">\(U_\alpha\)</span> on which <span class="arithmatex">\(k\)</span> continuous features define a homeomorphism</p>
+<div class="arithmatex">\[
+\psi_\alpha:U_\alpha\longrightarrow V_\alpha,
+\qquad V_\alpha\subseteq\mathbb R^k\ \text{open}.
+\]</div>
+<p>The feature values uniquely determine the state within <span class="arithmatex">\(U_\alpha\)</span>, and the inverse map depends continuously on those values. The pair <span class="arithmatex">\((U_\alpha,\psi_\alpha)\)</span> is a <strong>coordinate chart</strong>.</p>
+<p><strong>Smooth compatibility.</strong> Whenever <span class="arithmatex">\(U_\alpha\cap U_\beta\neq\varnothing\)</span>, the change of coordinates</p>
+<div class="arithmatex">\[
+\psi_\beta\circ\psi_\alpha^{-1}:
+\psi_\alpha(U_\alpha\cap U_\beta)
+\longrightarrow
+\psi_\beta(U_\alpha\cap U_\beta)
+\]</div>
+<p>is smooth in both directions.</p>
+<p>These charts form a smooth atlas and give <span class="arithmatex">\(\Omega\)</span> the structure of a <strong>smooth manifold</strong> of dimension <span class="arithmatex">\(k\)</span>. The existence of such features is an additional hypothesis about the experiment. The metric alone does not guarantee it.</p>
+<p>In our example, the charts have coordinates <span class="arithmatex">\((m,\theta)\)</span> and their transition maps are smooth on each component of the overlap. Both charts cross the classification boundary <span class="arithmatex">\(m=m_0\)</span>. A chart answers the question of how to describe a state locally. A class answers the question of which states have the same label.</p>
+<h3 id="intrinsic-and-ambient-dimension">Intrinsic and ambient dimension</h3>
+<p>Suppose that <span class="arithmatex">\(X:\Omega\to\mathbb R^D\)</span> is a smooth embedding. Its image</p>
+<div class="arithmatex">\[
+\mathcal M=X(\Omega)\subseteq\mathbb R^D
+\]</div>
+<p>is then a smooth submanifold of dimension <span class="arithmatex">\(k\)</span>. When <span class="arithmatex">\(k\ll D\)</span>, a small number of local coordinates determines a large number of recorded values. This is an exact form of the manifold hypothesis.</p>
+<p>An observation map may also identify distinct states or lose rank. In that case its image need not be a smooth manifold of dimension <span class="arithmatex">\(k\)</span>. We shall return to the case of noisy observations once we have introduced a probability measure.</p>
+<h2 id="tangent-space">Tangent space</h2>
+<p>On a general manifold there is no intrinsic way to subtract two states or to multiply a state by a scalar. We can nevertheless describe the direction in which a state changes by recording how its features change.</p>
+<p>Let <span class="arithmatex">\(\gamma:(-\epsilon,\epsilon)\to\Omega\)</span> be a smooth curve with <span class="arithmatex">\(\gamma(0)=\omega\)</span>. For each smooth real-valued function <span class="arithmatex">\(f\)</span> defined near <span class="arithmatex">\(\omega\)</span>, its rate of change along the curve is</p>
+<div class="arithmatex">\[
+v(f)=\left.\frac{d}{dt}f(\gamma(t))\right|_{t=0}.
+\]</div>
+<p>This operation is linear and obeys the product rule. We use these properties to define a tangent vector without choosing a particular curve.</p>
+<p><strong>Definition.</strong> A <strong>tangent vector</strong> at <span class="arithmatex">\(\omega\)</span> is a derivation <span class="arithmatex">\(v\)</span> on the germs of smooth real-valued functions at <span class="arithmatex">\(\omega\)</span>. Two functions define the same germ if they agree on some neighborhood of <span class="arithmatex">\(\omega\)</span>. For all such functions <span class="arithmatex">\(f,g\)</span> and all <span class="arithmatex">\(a,b\in\mathbb R\)</span>, a derivation satisfies</p>
+<div class="arithmatex">\[
+\begin{aligned}
+v(af+bg)&amp;=a\,v(f)+b\,v(g),\\
+v(fg)&amp;=f(\omega)v(g)+g(\omega)v(f).
+\end{aligned}
+\]</div>
+<p>The set of all derivations at <span class="arithmatex">\(\omega\)</span> forms a real vector space, the <strong>tangent space</strong> <span class="arithmatex">\(T_\omega\Omega\)</span>. The product rule applied to <span class="arithmatex">\(1\cdot1\)</span> gives <span class="arithmatex">\(v(1)=0\)</span>, so linearity implies that <span class="arithmatex">\(v\)</span> vanishes on constants.</p>
+<h3 id="coordinate-expression">Coordinate expression</h3>
+<p>Choose a chart <span class="arithmatex">\(\psi=(x^1,\ldots,x^k)\)</span> around <span class="arithmatex">\(\omega\)</span>. Write <span class="arithmatex">\(\mathbf a=\psi(\omega)\)</span> and <span class="arithmatex">\(F=f\circ\psi^{-1}\)</span>. On a sufficiently small ball around <span class="arithmatex">\(\mathbf a\)</span>, the fundamental theorem of calculus along a straight segment gives the exact identity</p>
+<div class="arithmatex">\[
+F(\mathbf x)-F(\mathbf a)
+=\sum_{\mu=1}^k(x^\mu-a^\mu)G_\mu(\mathbf x),
+\]</div>
+<p>where</p>
+<div class="arithmatex">\[
+G_\mu(\mathbf x)=
+\int_0^1
+\frac{\partial F}{\partial x^\mu}
+\bigl(\mathbf a+t(\mathbf x-\mathbf a)\bigr)\,dt.
+\]</div>
+<p>Each <span class="arithmatex">\(G_\mu\)</span> is smooth and <span class="arithmatex">\(G_\mu(\mathbf a)=\partial F/\partial x^\mu(\mathbf a)\)</span>. Composing the identity with <span class="arithmatex">\(\psi\)</span> and applying <span class="arithmatex">\(v\)</span>, the terms containing <span class="arithmatex">\(v(G_\mu\circ\psi)\)</span> vanish because <span class="arithmatex">\(x^\mu(\omega)-a^\mu=0\)</span>. Hence</p>
+<div class="arithmatex">\[
+v(f)=
+\sum_{\mu=1}^k
+v(x^\mu)
+\frac{\partial(f\circ\psi^{-1})}{\partial x^\mu}(\mathbf a).
+\]</div>
+<p>We define the coordinate derivations by</p>
+<div class="arithmatex">\[
+\left.\frac{\partial}{\partial x^\mu}\right|_\omega(f)
+=
+\frac{\partial(f\circ\psi^{-1})}{\partial x^\mu}(\mathbf a).
+\]</div>
+<p>They span <span class="arithmatex">\(T_\omega\Omega\)</span> by the preceding identity. Applying them to the coordinate functions <span class="arithmatex">\(x^\nu\)</span> gives the Kronecker delta <span class="arithmatex">\(\delta^\nu_\mu\)</span>, which proves linear independence. Thus every tangent vector has a unique expansion</p>
+<div class="arithmatex">\[
+v=\sum_{\mu=1}^k v^\mu
+\left.\frac{\partial}{\partial x^\mu}\right|_\omega,
+\qquad
+v^\mu=v(x^\mu).
+\]</div>
+<p>In a second coordinate system <span class="arithmatex">\((y^1,\ldots,y^k)\)</span>, the same vector has components</p>
+<div class="arithmatex">\[
+\widetilde v^\nu
+=v(y^\nu)
+=\sum_{\mu=1}^k
+\frac{\partial y^\nu}{\partial x^\mu}(\omega)\,v^\mu.
+\]</div>
+<p>The components change with the chart, while the number <span class="arithmatex">\(v(f)\)</span> is independent of the coordinates used to compute it. Every such derivation can be realized by a curve. In the chosen coordinates, take the straight line <span class="arithmatex">\(\mathbf a+t(v^1,\ldots,v^k)\)</span> for sufficiently small <span class="arithmatex">\(t\)</span> and map it back to <span class="arithmatex">\(\Omega\)</span> through <span class="arithmatex">\(\psi^{-1}\)</span>.</p>
+<p>The disjoint union of the tangent spaces is the <strong>tangent bundle</strong></p>
+<div class="arithmatex">\[
+T\Omega=\bigsqcup_{\omega\in\Omega}T_\omega\Omega.
+\]</div>
+<p>The coordinate transformation above gives it a smooth structure of dimension <span class="arithmatex">\(2k\)</span>, with local coordinates <span class="arithmatex">\((x^1,\ldots,x^k,v^1,\ldots,v^k)\)</span>.</p>
+<h2 id="cotangent-space">Cotangent space</h2>
+<p>A tangent vector describes a possible infinitesimal change of state. We now ask how a given feature responds to that change.</p>
+<p>The <strong>cotangent space</strong> at <span class="arithmatex">\(\omega\)</span> is the dual vector space</p>
+<div class="arithmatex">\[
+T_\omega^*\Omega
+=\operatorname{Hom}_{\mathbb R}(T_\omega\Omega,\mathbb R).
+\]</div>
+<p>Its elements are called <strong>covectors</strong>. Every smooth feature <span class="arithmatex">\(f\)</span> determines a covector, its <strong>differential</strong> at <span class="arithmatex">\(\omega\)</span>, through the rule</p>
+<div class="arithmatex">\[
+df_\omega(v)=v(f).
+\]</div>
+<p>In particular, the differentials of the coordinate functions form the dual basis, since</p>
+<div class="arithmatex">\[
+dx^\mu_\omega
+\left(\left.\frac{\partial}{\partial x^\nu}\right|_\omega\right)
+=\delta^\mu_\nu.
+\]</div>
+<p>A covector <span class="arithmatex">\(p\in T_\omega^*\Omega\)</span> therefore has the coordinate expression</p>
+<div class="arithmatex">\[
+p=\sum_{\mu=1}^k p_\mu\,dx^\mu_\omega,
+\qquad
+p(v)=\sum_{\mu=1}^k p_\mu v^\mu.
+\]</div>
+<p>For the differential of a feature we obtain</p>
+<div class="arithmatex">\[
+df_\omega=
+\sum_{\mu=1}^k
+\frac{\partial(f\circ\psi^{-1})}{\partial x^\mu}
+\bigl(\psi(\omega)\bigr)\,dx^\mu_\omega.
+\]</div>
+<p>The <strong>cotangent bundle</strong></p>
+<div class="arithmatex">\[
+T^*\Omega=\bigsqcup_{\omega\in\Omega}T_\omega^*\Omega
+\]</div>
+<p>is a smooth manifold of dimension <span class="arithmatex">\(2k\)</span> with local coordinates <span class="arithmatex">\((x^1,\ldots,x^k,p_1,\ldots,p_k)\)</span>. A smooth assignment of a covector to each point is a <strong>differential one-form</strong>. For example, a smooth function <span class="arithmatex">\(f\)</span> on <span class="arithmatex">\(\Omega\)</span> defines the one-form <span class="arithmatex">\(df\)</span>.</p>
+<h3 id="which-changes-can-a-representation-detect">Which changes can a representation detect?</h3>
+<p>For a smooth representation <span class="arithmatex">\(\psi=(f^1,\ldots,f^n)\)</span>, the differential collects the responses of all its features,</p>
+<div class="arithmatex">\[
+d\psi_\omega(v)
+=\bigl(df^1_\omega(v),\ldots,df^n_\omega(v)\bigr)
+\in\mathbb R^n.
+\]</div>
+<p>The kernel of this linear map consists of the directions that leave every feature unchanged to first order. In the mass and viewing angle experiment, write</p>
+<div class="arithmatex">\[
+v=\dot m\left.\frac{\partial}{\partial m}\right|_\omega
++\dot\theta\left.\frac{\partial}{\partial\theta}\right|_\omega.
+\]</div>
+<p>For the representation <span class="arithmatex">\(\psi(m,\mathbf u)=m\)</span>, we have</p>
+<div class="arithmatex">\[
+d\psi_\omega(v)=\dot m,
+\qquad
+\ker d\psi_\omega=
+\operatorname{span}\left\{
+\left.\frac{\partial}{\partial\theta}\right|_\omega
+\right\}.
+\]</div>
+<p>The representation discards the viewing direction entirely and still determines the threshold label. In general, vanishing to first order is a weaker property. For instance, the feature <span class="arithmatex">\(\cos\theta\)</span> has zero angular derivative at <span class="arithmatex">\(\theta=0\)</span>, although every sufficiently small nonzero rotation away from zero changes its value.</p>
+<h2 id="probability-space">Probability space</h2>
+<p>The geometry of <span class="arithmatex">\(\Omega\)</span> specifies which states are close and how features vary. To describe how frequently different states occur, we equip <span class="arithmatex">\(\Omega\)</span> with a probability measure.</p>
+<p>The <strong>Borel <span class="arithmatex">\(\sigma\)</span>-algebra</strong> is the smallest <span class="arithmatex">\(\sigma\)</span>-algebra containing every open set,</p>
+<div class="arithmatex">\[
+\mathcal B(\Omega)=\sigma(\mathcal T_d).
+\]</div>
+<p>A probability measure <span class="arithmatex">\(P\)</span> on this <span class="arithmatex">\(\sigma\)</span>-algebra gives us the probability space</p>
+<div class="arithmatex">\[
+(\Omega,\mathcal B(\Omega),P).
+\]</div>
+<p>Let <span class="arithmatex">\((\mathcal E,\mathcal F)\)</span> be a measurable space. A <strong>random variable</strong> with values in <span class="arithmatex">\(\mathcal E\)</span> is a map <span class="arithmatex">\(Z:\Omega\to\mathcal E\)</span> such that</p>
+<div class="arithmatex">\[
+Z^{-1}(A)\in\mathcal B(\Omega)
+\qquad\text{for every }A\in\mathcal F.
+\]</div>
+<p>In particular, every continuous real-valued feature is measurable with respect to the Borel <span class="arithmatex">\(\sigma\)</span>-algebra on <span class="arithmatex">\(\mathbb R\)</span>. For a finite label set equipped with all its subsets, the classification <span class="arithmatex">\(Y\)</span> is measurable precisely when each class is Borel. In that case,</p>
+<div class="arithmatex">\[
+P(Y=\alpha)=P(\mathcal C_\alpha).
+\]</div>
+<p>A measurable representation <span class="arithmatex">\(\psi:\Omega\to\mathbb R^n\)</span> induces a probability measure on feature space. This measure, called the <strong>pushforward</strong> of <span class="arithmatex">\(P\)</span> by <span class="arithmatex">\(\psi\)</span>, is given by</p>
+<div class="arithmatex">\[
+P_\psi(A)=(\psi_*P)(A)=P\bigl(\psi^{-1}(A)\bigr)
+\qquad
+\text{for } A\in\mathcal B(\mathbb R^n).
+\]</div>
+<h3 id="stability-with-probability-one">Stability with probability one</h3>
+<p>We can now express the hypothesis that almost every state admits a neighborhood on which the classification is constant,</p>
+<div class="arithmatex">\[
+P\left(
+\bigcup_{\alpha\in\mathcal Y}
+\operatorname{int}(\mathcal C_\alpha)
+\right)=1.
+\]</div>
+<p>In the threshold experiment this condition reduces to <span class="arithmatex">\(P(m=m_0)=0\)</span>. It holds whenever the mass has a continuous probability density. A distribution that assigns positive probability to the threshold itself would violate it, even though the geometry and the classification rule remain the same.</p>
+<h3 id="observations-near-a-manifold">Observations near a manifold</h3>
+<p>Finally, let <span class="arithmatex">\(P_X\)</span> denote the distribution of the recorded observations, including any measurement noise. For a candidate smooth submanifold <span class="arithmatex">\(\mathcal M\subseteq\mathbb R^D\)</span> of dimension <span class="arithmatex">\(k\ll D\)</span>, define</p>
+<div class="arithmatex">\[
+\operatorname{dist}(\mathbf x,\mathcal M)
+=\inf_{\mathbf z\in\mathcal M}\|\mathbf x-\mathbf z\|_2.
+\]</div>
+<p>A probabilistic version of the manifold hypothesis asks whether there exists such a manifold for which</p>
+<div class="arithmatex">\[
+\int_{\mathbb R^D}
+\operatorname{dist}(\mathbf x,\mathcal M)^2\,dP_X(\mathbf x)
+\leq\varepsilon^2.
+\]</div>
+<p>Here <span class="arithmatex">\(\varepsilon\)</span> sets the tolerated root mean square distance from the manifold. To make this a meaningful empirical question, we must also restrict the geometric complexity of the candidate manifolds. A sufficiently winding curve can pass through any finite collection of distinct points in the plane. Its agreement with the sample alone tells us little about future observations.</p>
+<p>The dimension needed to describe observations and the number of features needed to solve a task answer different questions. Our idealized experiment requires two local coordinates to specify a state. One feature determines whether the animal reaches the prescribed mass. Whether a photograph supplies that feature is a third question, settled by the observation map.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
